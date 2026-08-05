@@ -269,18 +269,58 @@
       "_key": "!tables.results!tV0hmp97KlSC1OBo.n9dvF6DXMXOlaRhS"
     },
     {
-      "text": "Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic.",
       "range": [
         96,
         100
       ],
       "_id": "dTM9iXeEdHXov5q8",
-      "type": 0,
-      "documentId": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic.</p>",
+      "name": "Major Plot Twist (3 - 4)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.tV0hmp97KlSC1OBo",
       "_key": "!tables.results!tV0hmp97KlSC1OBo.dTM9iXeEdHXov5q8"
+    },
+    {
+      "range": [
+        96,
+        100
+      ],
+      "_id": "pae9JwtzZcTmm1mD",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic.</p>",
+      "name": "Major Plot Twist (3 - 4)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.tV0hmp97KlSC1OBo",
+      "_key": "!tables.results!tV0hmp97KlSC1OBo.pae9JwtzZcTmm1mD"
     }
   ],
   "folder": "JGoBiGjNOZyH38MA",

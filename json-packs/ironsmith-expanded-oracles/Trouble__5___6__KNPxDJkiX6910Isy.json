@@ -678,19 +678,58 @@
       "_key": "!tables.results!KNPxDJkiX6910Isy.yLQeX7oTduE2IKwx"
     },
     {
-      "text": "Roll twice",
       "range": [
         91,
         100
       ],
       "_id": "zWoftQNI9eWkSHTX",
-      "type": 0,
-      "documentId": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (5 - 6)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.KNPxDJkiX6910Isy",
       "_key": "!tables.results!KNPxDJkiX6910Isy.zWoftQNI9eWkSHTX"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "h3air5vRDUkLdX09",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (5 - 6)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.KNPxDJkiX6910Isy",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.h3air5vRDUkLdX09"
     }
   ],
   "folder": "6B9UAC7H5jYXUrLc",

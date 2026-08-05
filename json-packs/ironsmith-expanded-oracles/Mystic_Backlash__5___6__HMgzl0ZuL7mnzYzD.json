@@ -339,18 +339,58 @@
       "_key": "!tables.results!HMgzl0ZuL7mnzYzD.cDEyJirO5rZnad1E"
     },
     {
-      "text": "Roll twice more on this table. Both results occur. If they are the same result, make it worse.",
       "range": [
         97,
         100
       ],
       "_id": "jM2rCcMnb1C3cjou",
-      "type": 0,
-      "documentId": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice more on this table. Both results occur. If they are the same result, make it worse.</p>",
+      "name": "Mystic Backlash (5 - 6)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.HMgzl0ZuL7mnzYzD",
       "_key": "!tables.results!HMgzl0ZuL7mnzYzD.jM2rCcMnb1C3cjou"
+    },
+    {
+      "range": [
+        97,
+        100
+      ],
+      "_id": "hEUoUaOqsyllPdpR",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice more on this table. Both results occur. If they are the same result, make it worse.</p>",
+      "name": "Mystic Backlash (5 - 6)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.HMgzl0ZuL7mnzYzD",
+      "_key": "!tables.results!HMgzl0ZuL7mnzYzD.hEUoUaOqsyllPdpR"
     }
   ],
   "folder": "JGoBiGjNOZyH38MA",

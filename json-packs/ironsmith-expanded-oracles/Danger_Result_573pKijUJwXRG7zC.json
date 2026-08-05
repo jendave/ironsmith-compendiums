@@ -171,19 +171,58 @@
       "_key": "!tables.results!573pKijUJwXRG7zC.3ud5yefBZGJro8oe"
     },
     {
-      "type": 0,
-      "weight": 1,
       "range": [
         95,
         100
       ],
-      "drawn": false,
       "_id": "9WJSDasn6OG1KRLC",
-      "text": "Roll twice and combine the results.",
-      "documentId": null,
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice and combine the results.</p>",
+      "name": "Danger Result",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.573pKijUJwXRG7zC",
       "_key": "!tables.results!573pKijUJwXRG7zC.9WJSDasn6OG1KRLC"
+    },
+    {
+      "range": [
+        95,
+        100
+      ],
+      "_id": "bIVpsxfaH8rbu8Q6",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice and combine the results.</p>",
+      "name": "Danger Result",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.573pKijUJwXRG7zC",
+      "_key": "!tables.results!573pKijUJwXRG7zC.bIVpsxfaH8rbu8Q6"
     }
   ],
   "replacement": true,

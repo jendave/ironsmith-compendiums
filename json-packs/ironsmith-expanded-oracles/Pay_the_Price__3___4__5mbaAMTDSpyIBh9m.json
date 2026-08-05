@@ -213,18 +213,58 @@
       "_key": "!tables.results!5mbaAMTDSpyIBh9m.eK23FEDyRxIR8y9n"
     },
     {
-      "text": "Roll twice more on this table. Both results occur. If they are the same result, make it worse.",
       "range": [
         99,
         100
       ],
       "_id": "XEcpjO9nA4BegK9T",
-      "type": 0,
-      "documentId": null,
+      "type": "document",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice more on this table. Both results occur. If they are the same result, make it worse.</p>",
+      "name": "Pay the Price (3 - 4)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.5mbaAMTDSpyIBh9m",
       "_key": "!tables.results!5mbaAMTDSpyIBh9m.XEcpjO9nA4BegK9T"
+    },
+    {
+      "range": [
+        99,
+        100
+      ],
+      "_id": "F8PrKm19ylfr13jd",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice more on this table. Both results occur. If they are the same result, make it worse.</p>",
+      "name": "Pay the Price (3 - 4)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.5mbaAMTDSpyIBh9m",
+      "_key": "!tables.results!5mbaAMTDSpyIBh9m.F8PrKm19ylfr13jd"
     }
   ],
   "folder": "qVZwUtpBoNriLLjc",
