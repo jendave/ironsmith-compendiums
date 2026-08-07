@@ -2,6 +2,10 @@
 
 [Ironsmith Compendiums for Ironsworn](https://foundryvtt.com/packages/ironsmith-expanded-oracles)
 
+## [2.3.1](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-07)
+
+* Add "Roll twice" and "Roll three times" functionality to tables.
+
 ## [2.3.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-07-10)
 
 * Create build process.
