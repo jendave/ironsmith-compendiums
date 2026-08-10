@@ -3,153 +3,263 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Agonizing",
       "range": [
         1,
         1
       ],
       "_id": "RuocNARyJ5IX8OTR",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Agonizing",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.RuocNARyJ5IX8OTR"
     },
     {
-      "text": "Arcane",
       "range": [
         2,
         2
       ],
       "_id": "6u5iKtxm0uN9yZip",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Arcane",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.6u5iKtxm0uN9yZip"
     },
     {
-      "text": "Chilling",
       "range": [
         3,
         3
       ],
       "_id": "JIFOps46YEVOb9B8",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Chilling",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.JIFOps46YEVOb9B8"
     },
     {
-      "text": "Condemned",
       "range": [
         4,
         4
       ],
       "_id": "32HX4TqeM6WQQZoy",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Condemned",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.32HX4TqeM6WQQZoy"
     },
     {
-      "text": "Dire",
       "range": [
         5,
         5
       ],
       "_id": "Axg8uegOhxtJOUvp",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dire",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.Axg8uegOhxtJOUvp"
     },
     {
-      "text": "Innocent",
       "range": [
         6,
         6
       ],
       "_id": "jBo2wVnenD9L0E01",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Innocent",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.jBo2wVnenD9L0E01"
     },
     {
-      "text": "Mistaken",
       "range": [
         7,
         7
       ],
       "_id": "22WFS6aEgIr2fKmp",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mistaken",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.22WFS6aEgIr2fKmp"
     },
     {
-      "text": "Misunderstood",
       "range": [
         8,
         8
       ],
       "_id": "LP5GyfGjFDRhQgtt",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Misunderstood",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.LP5GyfGjFDRhQgtt"
     },
     {
-      "text": "Shadowy",
       "range": [
         9,
         9
       ],
       "_id": "a4zVg4z7tp8nGNkM",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Shadowy",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.a4zVg4z7tp8nGNkM"
     },
     {
-      "text": "Vindictive",
       "range": [
         10,
         10
       ],
       "_id": "SbtSP0xFHhEs2yEi",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vindictive",
+      "name": "",
       "_key": "!tables.results!3mYV6Lod9xLwAr8h.SbtSP0xFHhEs2yEi"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.3mYV6Lod9xLwAr8h"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791158954,
     "modifiedTime": 1702851799922,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.3mYV6Lod9xLwAr8h",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!3mYV6Lod9xLwAr8h"
 }

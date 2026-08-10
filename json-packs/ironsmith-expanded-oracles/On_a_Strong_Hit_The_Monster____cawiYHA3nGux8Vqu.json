@@ -3,153 +3,263 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Is killed outright.",
       "range": [
         1,
         1
       ],
       "_id": "56P23ZnnAh20ZKOi",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Is killed outright.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.56P23ZnnAh20ZKOi"
     },
     {
-      "text": "Falls unconscious and is at your mercy.",
       "range": [
         2,
         2
       ],
       "_id": "erfyLXL4WmKD319z",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Falls unconscious and is at your mercy.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.erfyLXL4WmKD319z"
     },
     {
-      "text": "Has you at its mercy but fails to follow through and then calmly retreats.",
       "range": [
         3,
         3
       ],
       "_id": "CF7FbpoynmmZZ3AG",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Has you at its mercy but fails to follow through and then calmly retreats.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.CF7FbpoynmmZZ3AG"
     },
     {
-      "text": "Ceases attacking and cowers submissively.",
       "range": [
         4,
         4
       ],
       "_id": "iMXnybAfTKvTHPWF",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ceases attacking and cowers submissively.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.iMXnybAfTKvTHPWF"
     },
     {
-      "text": "Is maimed and no longer poses a threat.",
       "range": [
         5,
         5
       ],
       "_id": "cS2IRyjuPSILjyrt",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Is maimed and no longer poses a threat.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.cS2IRyjuPSILjyrt"
     },
     {
-      "text": "Is gravely injured and lays dying.",
       "range": [
         6,
         6
       ],
       "_id": "WWOtSPTVuPw0DfVz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Is gravely injured and lays dying.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.WWOtSPTVuPw0DfVz"
     },
     {
-      "text": "Loses its most powerful weapon or attack and is impotent in the fight.",
       "range": [
         7,
         7
       ],
       "_id": "n3D1r3WucETEbMqI",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Loses its most powerful weapon or attack and is impotent in the fight.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.n3D1r3WucETEbMqI"
     },
     {
-      "text": "Obtains a recognizable injury and flees in fear.",
       "range": [
         8,
         8
       ],
       "_id": "BLacT7CywhYBLZUl",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Obtains a recognizable injury and flees in fear.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.BLacT7CywhYBLZUl"
     },
     {
-      "text": "Realizes it has lost this battle and flees in a rage to regroup.",
       "range": [
         9,
         9
       ],
       "_id": "paQ73D1CJcTF3xhv",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Realizes it has lost this battle and flees in a rage to regroup.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.paQ73D1CJcTF3xhv"
     },
     {
-      "text": "Changes its stance from aggressive to grudging respect and ceases its attack.",
       "range": [
         10,
         10
       ],
       "_id": "m6ce2TsyMLeaey4n",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Changes its stance from aggressive to grudging respect and ceases its attack.",
+      "name": "",
       "_key": "!tables.results!cawiYHA3nGux8Vqu.m6ce2TsyMLeaey4n"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.cawiYHA3nGux8Vqu"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159601,
     "modifiedTime": 1702854175324,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.cawiYHA3nGux8Vqu",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!cawiYHA3nGux8Vqu"
 }

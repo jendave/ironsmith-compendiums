@@ -1,5 +1,5 @@
 {
-  "name": "Moves",
+  "name": "Move Oracles",
   "type": "RollTable",
   "sorting": "a",
   "_id": "qVZwUtpBoNriLLjc",
@@ -9,11 +9,15 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695946450824,
-    "modifiedTime": 1702841770773,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "modifiedTime": 1786334370280,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
   "color": null,
+  "description": "",
   "_key": "!folders!qVZwUtpBoNriLLjc"
 }

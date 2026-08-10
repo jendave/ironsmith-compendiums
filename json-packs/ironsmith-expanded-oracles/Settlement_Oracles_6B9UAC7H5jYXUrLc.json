@@ -1,5 +1,5 @@
 {
-  "name": "Settlement",
+  "name": "Settlement Oracles",
   "sorting": "a",
   "folder": null,
   "type": "RollTable",
@@ -10,10 +10,14 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.4",
-    "coreVersion": "11.309",
+    "coreVersion": "13.351",
     "createdTime": 1695791850298,
-    "modifiedTime": 1695962344307,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "modifiedTime": 1786334388492,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
+  "description": "",
   "_key": "!folders!6B9UAC7H5jYXUrLc"
 }

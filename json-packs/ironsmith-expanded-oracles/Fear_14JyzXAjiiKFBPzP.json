@@ -3,303 +3,523 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Total darkness",
       "range": [
         1,
         5
       ],
       "_id": "VbQkpP27AAXIlrVf",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Total darkness",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.VbQkpP27AAXIlrVf"
     },
     {
-      "text": "Bright lights",
       "range": [
         6,
         10
       ],
       "_id": "9tnSOilyMI8iziji",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bright lights",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.9tnSOilyMI8iziji"
     },
     {
-      "text": "Being alone",
       "range": [
         11,
         15
       ],
       "_id": "PFvPwSaUWW7sY7mn",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Being alone",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.PFvPwSaUWW7sY7mn"
     },
     {
-      "text": "Being in a crowd or large group of people",
       "range": [
         16,
         20
       ],
       "_id": "17YKkmIlcjHqGqWd",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Being in a crowd or large group of people",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.17YKkmIlcjHqGqWd"
     },
     {
-      "text": "Large, open spaces",
       "range": [
         21,
         25
       ],
       "_id": "hnGWQ8FXljxa3Scw",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Large, open spaces",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.hnGWQ8FXljxa3Scw"
     },
     {
-      "text": "Small, enclosed spaces",
       "range": [
         26,
         30
       ],
       "_id": "cXVh92f8GeCUQXvz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Small, enclosed spaces",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.cXVh92f8GeCUQXvz"
     },
     {
-      "text": "Insects with exoskeletons",
       "range": [
         31,
         35
       ],
       "_id": "5IVWTFDdfgqm6FNs",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Insects with exoskeletons",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.5IVWTFDdfgqm6FNs"
     },
     {
-      "text": "Heights",
       "range": [
         36,
         40
       ],
       "_id": "n8cJQYbkZHcsIY1K",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Heights",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.n8cJQYbkZHcsIY1K"
     },
     {
-      "text": "Specific animal or beast",
       "range": [
         41,
         45
       ],
       "_id": "aLOBby4n9YR4yLze",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Specific animal or beast",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.aLOBby4n9YR4yLze"
     },
     {
-      "text": "Specific horror",
       "range": [
         46,
         50
       ],
       "_id": "mqxljhL0PpPqKL2Y",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Specific horror",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.mqxljhL0PpPqKL2Y"
     },
     {
-      "text": "Fire",
       "range": [
         51,
         55
       ],
       "_id": "Q3lEetQfRp3d7kXm",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Fire",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.Q3lEetQfRp3d7kXm"
     },
     {
-      "text": "Blood and severe wounds",
       "range": [
         56,
         60
       ],
       "_id": "gY1A2ui2smsers1Y",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Blood and severe wounds",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.gY1A2ui2smsers1Y"
     },
     {
-      "text": "Storms, particularly with thunder and lightning",
       "range": [
         61,
         65
       ],
       "_id": "KHTVbkZFQRGhJtml",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Storms, particularly with thunder and lightning",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.KHTVbkZFQRGhJtml"
     },
     {
-      "text": "Water, particularly deep and murky pools",
       "range": [
         66,
         70
       ],
       "_id": "u1LT0du0OKBhNKZz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Water, particularly deep and murky pools",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.u1LT0du0OKBhNKZz"
     },
     {
-      "text": "The opposite or a different gender",
       "range": [
         71,
         75
       ],
       "_id": "w5iNllHoHuLk24kh",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The opposite or a different gender",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.w5iNllHoHuLk24kh"
     },
     {
-      "text": "Dead bodies",
       "range": [
         76,
         80
       ],
       "_id": "RgE3IVmVY20BNw74",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dead bodies",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.RgE3IVmVY20BNw74"
     },
     {
-      "text": "Boats",
       "range": [
         81,
         85
       ],
       "_id": "NSmKL1WRwN532twK",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Boats",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.NSmKL1WRwN532twK"
     },
     {
-      "text": "Flowing water, particularly swift rivers or rapids",
       "range": [
         86,
         90
       ],
       "_id": "UfUHZU1JhtGxk7s2",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Flowing water, particularly swift rivers or rapids",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.UfUHZU1JhtGxk7s2"
     },
     {
-      "text": "Precipitation, particularly torrential rains or sleet",
       "range": [
         91,
         95
       ],
       "_id": "t7VFXbh5dMq5hJDy",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Precipitation, particularly torrential rains or sleet",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.t7VFXbh5dMq5hJDy"
     },
     {
-      "text": "Disease",
       "range": [
         96,
         100
       ],
       "_id": "3hGzXbzvfTfeJSJz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Disease",
+      "name": "",
       "_key": "!tables.results!14JyzXAjiiKFBPzP.3hGzXbzvfTfeJSJz"
     }
   ],
@@ -315,17 +535,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.14JyzXAjiiKFBPzP"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791158606,
     "modifiedTime": 1702851675479,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.14JyzXAjiiKFBPzP",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!14JyzXAjiiKFBPzP"
 }

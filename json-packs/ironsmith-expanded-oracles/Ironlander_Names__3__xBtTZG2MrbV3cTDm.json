@@ -1,0 +1,2630 @@
+{
+  "name": "Ironlander Names (3)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        1
+      ],
+      "_id": "da9O2DMpkBLHwrEB",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rafe",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.da9O2DMpkBLHwrEB"
+    },
+    {
+      "range": [
+        2,
+        2
+      ],
+      "_id": "NthHoyuOhPVsw0I5",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Eydis",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.NthHoyuOhPVsw0I5"
+    },
+    {
+      "range": [
+        3,
+        3
+      ],
+      "_id": "vg5F3GiqiCQnExxJ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Snorri",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.vg5F3GiqiCQnExxJ"
+    },
+    {
+      "range": [
+        4,
+        4
+      ],
+      "_id": "tnnQRozWwuVhfkZI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Orvar",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.tnnQRozWwuVhfkZI"
+    },
+    {
+      "range": [
+        5,
+        5
+      ],
+      "_id": "jryOEEfK7Pp6s4Ks",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ragnheidr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.jryOEEfK7Pp6s4Ks"
+    },
+    {
+      "range": [
+        6,
+        6
+      ],
+      "_id": "H8UvbDTJ1UYvZdS5",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tarben",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.H8UvbDTJ1UYvZdS5"
+    },
+    {
+      "range": [
+        7,
+        7
+      ],
+      "_id": "5aTnU4gbUh7jPiPc",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dagrun",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.5aTnU4gbUh7jPiPc"
+    },
+    {
+      "range": [
+        8,
+        8
+      ],
+      "_id": "EowGkL6hVHrczIiV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bragi",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.EowGkL6hVHrczIiV"
+    },
+    {
+      "range": [
+        9,
+        9
+      ],
+      "_id": "w0Kl6nZ0XlANzGRr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hakonr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.w0Kl6nZ0XlANzGRr"
+    },
+    {
+      "range": [
+        10,
+        10
+      ],
+      "_id": "scBIyZmnQBjkbZXA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Guiscard",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.scBIyZmnQBjkbZXA"
+    },
+    {
+      "range": [
+        11,
+        11
+      ],
+      "_id": "1IxPQRzqsMqxQYsS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Esko",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.1IxPQRzqsMqxQYsS"
+    },
+    {
+      "range": [
+        12,
+        12
+      ],
+      "_id": "rUY2I9Mo76O6DiPE",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Alvar",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.rUY2I9Mo76O6DiPE"
+    },
+    {
+      "range": [
+        13,
+        13
+      ],
+      "_id": "R5hoeqy9sdiSrBUQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Turid",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.R5hoeqy9sdiSrBUQ"
+    },
+    {
+      "range": [
+        14,
+        14
+      ],
+      "_id": "DfDLWE8AkBW1MbVK",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gulla",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.DfDLWE8AkBW1MbVK"
+    },
+    {
+      "range": [
+        15,
+        15
+      ],
+      "_id": "oa4OsyMgdRMN0JaJ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gudrun",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.oa4OsyMgdRMN0JaJ"
+    },
+    {
+      "range": [
+        16,
+        16
+      ],
+      "_id": "1qRUdQB9GLRKm5sZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gunnhildr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.1qRUdQB9GLRKm5sZ"
+    },
+    {
+      "range": [
+        17,
+        17
+      ],
+      "_id": "YYrtQGA1W7zkk70q",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Aki",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.YYrtQGA1W7zkk70q"
+    },
+    {
+      "range": [
+        18,
+        18
+      ],
+      "_id": "NNmLaIzIBbJMg8X4",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Skuld",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.NNmLaIzIBbJMg8X4"
+    },
+    {
+      "range": [
+        19,
+        19
+      ],
+      "_id": "pkApPa4v9XHc7W9C",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gustavo",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.pkApPa4v9XHc7W9C"
+    },
+    {
+      "range": [
+        20,
+        20
+      ],
+      "_id": "FkWcZRacgNnFOxkE",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Loke",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.FkWcZRacgNnFOxkE"
+    },
+    {
+      "range": [
+        21,
+        21
+      ],
+      "_id": "v78FfyS3Wf5Ut7on",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vidar",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.v78FfyS3Wf5Ut7on"
+    },
+    {
+      "range": [
+        22,
+        22
+      ],
+      "_id": "IAo3j0AIWqGPwP78",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gudlaug",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.IAo3j0AIWqGPwP78"
+    },
+    {
+      "range": [
+        23,
+        23
+      ],
+      "_id": "y8AhFmJ3BCIh8UzX",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hroaldr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.y8AhFmJ3BCIh8UzX"
+    },
+    {
+      "range": [
+        24,
+        24
+      ],
+      "_id": "k6MVN8qyXaEcZB3x",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Asgeirr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.k6MVN8qyXaEcZB3x"
+    },
+    {
+      "range": [
+        25,
+        25
+      ],
+      "_id": "le9dr0Um2ac8xn3A",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Svea",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.le9dr0Um2ac8xn3A"
+    },
+    {
+      "range": [
+        26,
+        26
+      ],
+      "_id": "dFu8o6Shk6vxfcz7",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Trygve",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.dFu8o6Shk6vxfcz7"
+    },
+    {
+      "range": [
+        27,
+        27
+      ],
+      "_id": "rrbX4j6KIFEaILA6",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tora",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.rrbX4j6KIFEaILA6"
+    },
+    {
+      "range": [
+        28,
+        28
+      ],
+      "_id": "NPxH06ex2pLkcB5s",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Audhild",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.NPxH06ex2pLkcB5s"
+    },
+    {
+      "range": [
+        29,
+        29
+      ],
+      "_id": "8GbtzwUSYUZEsr4H",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Liva",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.8GbtzwUSYUZEsr4H"
+    },
+    {
+      "range": [
+        30,
+        30
+      ],
+      "_id": "17xdYUTIRoS5FynH",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tyra",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.17xdYUTIRoS5FynH"
+    },
+    {
+      "range": [
+        31,
+        31
+      ],
+      "_id": "sXtcVwZFm4Kys5NI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Haldor",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.sXtcVwZFm4Kys5NI"
+    },
+    {
+      "range": [
+        32,
+        32
+      ],
+      "_id": "t3tJj4SyXeHSXyRC",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Magnhildr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.t3tJj4SyXeHSXyRC"
+    },
+    {
+      "range": [
+        33,
+        33
+      ],
+      "_id": "Tqa6DzWZo6CyeAa1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Esbjorn",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.Tqa6DzWZo6CyeAa1"
+    },
+    {
+      "range": [
+        34,
+        34
+      ],
+      "_id": "usxoeY8VyEC7mraW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Stigr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.usxoeY8VyEC7mraW"
+    },
+    {
+      "range": [
+        35,
+        35
+      ],
+      "_id": "H8hfZ8vCKlRiK7LF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Steinarr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.H8hfZ8vCKlRiK7LF"
+    },
+    {
+      "range": [
+        36,
+        36
+      ],
+      "_id": "U1OAN5aSBbAWKpYE",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ingrid",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.U1OAN5aSBbAWKpYE"
+    },
+    {
+      "range": [
+        37,
+        37
+      ],
+      "_id": "7Vdyze2Cgf5ZbjW6",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Embla",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.7Vdyze2Cgf5ZbjW6"
+    },
+    {
+      "range": [
+        38,
+        38
+      ],
+      "_id": "47NgRJZ5WScVH9HF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ingebjorg",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.47NgRJZ5WScVH9HF"
+    },
+    {
+      "range": [
+        39,
+        39
+      ],
+      "_id": "O9YWJZPSnWyRfMDQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hallr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.O9YWJZPSnWyRfMDQ"
+    },
+    {
+      "range": [
+        40,
+        40
+      ],
+      "_id": "DgvKvqkFJ85w2PqC",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hallbjorn",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.DgvKvqkFJ85w2PqC"
+    },
+    {
+      "range": [
+        41,
+        41
+      ],
+      "_id": "GNvsgrGRIEm5TiRA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Brynhildr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.GNvsgrGRIEm5TiRA"
+    },
+    {
+      "range": [
+        42,
+        42
+      ],
+      "_id": "UH361ePHzoQGXI5a",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Solveig",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.UH361ePHzoQGXI5a"
+    },
+    {
+      "range": [
+        43,
+        43
+      ],
+      "_id": "o8x2Fo7fnhvXpTsi",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Oddvarr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.o8x2Fo7fnhvXpTsi"
+    },
+    {
+      "range": [
+        44,
+        44
+      ],
+      "_id": "R48jPErmWKPprnNr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Astridr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.R48jPErmWKPprnNr"
+    },
+    {
+      "range": [
+        45,
+        45
+      ],
+      "_id": "6ZzLNEboD1J86Npc",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Randi",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.6ZzLNEboD1J86Npc"
+    },
+    {
+      "range": [
+        46,
+        46
+      ],
+      "_id": "3DwZ3bBfujeLac61",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dagmar",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.3DwZ3bBfujeLac61"
+    },
+    {
+      "range": [
+        47,
+        47
+      ],
+      "_id": "EAhu1i1xJpQXdlPI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Indridi",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.EAhu1i1xJpQXdlPI"
+    },
+    {
+      "range": [
+        48,
+        48
+      ],
+      "_id": "q5Jh2nSP8GSCraMV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Idunn",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.q5Jh2nSP8GSCraMV"
+    },
+    {
+      "range": [
+        49,
+        49
+      ],
+      "_id": "ijWg9LZYgH41V2q2",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hildr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.ijWg9LZYgH41V2q2"
+    },
+    {
+      "range": [
+        50,
+        50
+      ],
+      "_id": "yhabpYL7Ho2WVT77",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Olli",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.yhabpYL7Ho2WVT77"
+    },
+    {
+      "range": [
+        51,
+        51
+      ],
+      "_id": "T23Qa5OdtVeTxQcn",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ingvar",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.T23Qa5OdtVeTxQcn"
+    },
+    {
+      "range": [
+        52,
+        52
+      ],
+      "_id": "wWwVheTDItvSMuYx",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Adalsteinn",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.wWwVheTDItvSMuYx"
+    },
+    {
+      "range": [
+        53,
+        53
+      ],
+      "_id": "FJpTyb6zfD0FD03S",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Borghild",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.FJpTyb6zfD0FD03S"
+    },
+    {
+      "range": [
+        54,
+        54
+      ],
+      "_id": "QH9ALCCqcBPuztef",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hjalmar",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.QH9ALCCqcBPuztef"
+    },
+    {
+      "range": [
+        55,
+        55
+      ],
+      "_id": "u1RSCDJnMUiwMeFR",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Laila",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.u1RSCDJnMUiwMeFR"
+    },
+    {
+      "range": [
+        56,
+        56
+      ],
+      "_id": "0jsEvjIWt1VUaS9p",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Oili",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.0jsEvjIWt1VUaS9p"
+    },
+    {
+      "range": [
+        57,
+        57
+      ],
+      "_id": "Vy4iv8jjYP0EuAqc",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hege",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.Vy4iv8jjYP0EuAqc"
+    },
+    {
+      "range": [
+        58,
+        58
+      ],
+      "_id": "VCjLMP6HkGYnMW1K",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Torhild",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.VCjLMP6HkGYnMW1K"
+    },
+    {
+      "range": [
+        59,
+        59
+      ],
+      "_id": "cOghzoJjkvFbTGQZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Siegfried",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.cOghzoJjkvFbTGQZ"
+    },
+    {
+      "range": [
+        60,
+        60
+      ],
+      "_id": "riHiUo43fcvjCAv6",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Esben",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.riHiUo43fcvjCAv6"
+    },
+    {
+      "range": [
+        61,
+        61
+      ],
+      "_id": "vXipDdkA2HPA09R7",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Leifr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.vXipDdkA2HPA09R7"
+    },
+    {
+      "range": [
+        62,
+        62
+      ],
+      "_id": "hQLrQh0Mkl4KSR4h",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Halvor",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.hQLrQh0Mkl4KSR4h"
+    },
+    {
+      "range": [
+        63,
+        63
+      ],
+      "_id": "RQkBULqY49umIRiR",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Espen",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.RQkBULqY49umIRiR"
+    },
+    {
+      "range": [
+        64,
+        64
+      ],
+      "_id": "zNxCnYQMCxL7Xz0E",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hilda",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.zNxCnYQMCxL7Xz0E"
+    },
+    {
+      "range": [
+        65,
+        65
+      ],
+      "_id": "3EZseycqW7jEF5fA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Viskrhordr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.3EZseycqW7jEF5fA"
+    },
+    {
+      "range": [
+        66,
+        66
+      ],
+      "_id": "Fqi0nnDckD4lsCLW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Piret",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.Fqi0nnDckD4lsCLW"
+    },
+    {
+      "range": [
+        67,
+        67
+      ],
+      "_id": "rEDDKbANimqGY3YX",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ulfr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.rEDDKbANimqGY3YX"
+    },
+    {
+      "range": [
+        68,
+        68
+      ],
+      "_id": "mKFJHwkjGrZJBGjI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Inge",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.mKFJHwkjGrZJBGjI"
+    },
+    {
+      "range": [
+        69,
+        69
+      ],
+      "_id": "0dqCg1fFuvjeXbLn",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hjordis",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.0dqCg1fFuvjeXbLn"
+    },
+    {
+      "range": [
+        70,
+        70
+      ],
+      "_id": "FCvyIbWbaNPxgq4i",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sorley",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.FCvyIbWbaNPxgq4i"
+    },
+    {
+      "range": [
+        71,
+        71
+      ],
+      "_id": "lRc9hzCFq8xc6H8i",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Baard",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.lRc9hzCFq8xc6H8i"
+    },
+    {
+      "range": [
+        72,
+        72
+      ],
+      "_id": "EOriP2JRx0QEuTKw",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sven",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.EOriP2JRx0QEuTKw"
+    },
+    {
+      "range": [
+        73,
+        73
+      ],
+      "_id": "iYHxfKh8SfjLOngq",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Skadi",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.iYHxfKh8SfjLOngq"
+    },
+    {
+      "range": [
+        74,
+        74
+      ],
+      "_id": "FjTMLmKVrB2w4dyy",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Leif",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.FjTMLmKVrB2w4dyy"
+    },
+    {
+      "range": [
+        75,
+        75
+      ],
+      "_id": "RyuxZ21RA7osxOFv",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Felagi",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.RyuxZ21RA7osxOFv"
+    },
+    {
+      "range": [
+        76,
+        76
+      ],
+      "_id": "ikGaARUonICOc4LR",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hugleikr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.ikGaARUonICOc4LR"
+    },
+    {
+      "range": [
+        77,
+        77
+      ],
+      "_id": "QhmJKddFfatBwuqZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Herleif",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.QhmJKddFfatBwuqZ"
+    },
+    {
+      "range": [
+        78,
+        78
+      ],
+      "_id": "d41CnA3lr8RftGMJ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Asbjorn",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.d41CnA3lr8RftGMJ"
+    },
+    {
+      "range": [
+        79,
+        79
+      ],
+      "_id": "j5cZDUV0gt6oRU1V",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Karr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.j5cZDUV0gt6oRU1V"
+    },
+    {
+      "range": [
+        80,
+        80
+      ],
+      "_id": "QByAT1fwAKRvBknG",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bjarni",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.QByAT1fwAKRvBknG"
+    },
+    {
+      "range": [
+        81,
+        81
+      ],
+      "_id": "CKhiUwtOupCClFc0",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Aric",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.CKhiUwtOupCClFc0"
+    },
+    {
+      "range": [
+        82,
+        82
+      ],
+      "_id": "mhbUqR7TgXaFUNJG",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Endre",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.mhbUqR7TgXaFUNJG"
+    },
+    {
+      "range": [
+        83,
+        83
+      ],
+      "_id": "eeRPIalGyNZ7c4YI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tasgall",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.eeRPIalGyNZ7c4YI"
+    },
+    {
+      "range": [
+        84,
+        84
+      ],
+      "_id": "fmMWHnOCwurFmNw2",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hrafnhildr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.fmMWHnOCwurFmNw2"
+    },
+    {
+      "range": [
+        85,
+        85
+      ],
+      "_id": "5mzsjX5GmpCePQue",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Torben",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.5mzsjX5GmpCePQue"
+    },
+    {
+      "range": [
+        86,
+        86
+      ],
+      "_id": "HaEbLjCr8yTZX3wh",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Birkir",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.HaEbLjCr8yTZX3wh"
+    },
+    {
+      "range": [
+        87,
+        87
+      ],
+      "_id": "dSbQZfXFJDcHOmQV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rollo",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.dSbQZfXFJDcHOmQV"
+    },
+    {
+      "range": [
+        88,
+        88
+      ],
+      "_id": "yDKJFMojWMy78tP3",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Olavi",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.yDKJFMojWMy78tP3"
+    },
+    {
+      "range": [
+        89,
+        89
+      ],
+      "_id": "cgXc7e63UMwuhzmV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hagen",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.cgXc7e63UMwuhzmV"
+    },
+    {
+      "range": [
+        90,
+        90
+      ],
+      "_id": "Qsj0lbqBNBbdFwO2",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Steinnunnr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.Qsj0lbqBNBbdFwO2"
+    },
+    {
+      "range": [
+        91,
+        91
+      ],
+      "_id": "e4xHyhi4fmEKCzmt",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Inguna",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.e4xHyhi4fmEKCzmt"
+    },
+    {
+      "range": [
+        92,
+        92
+      ],
+      "_id": "VQdgbGUU93AYOWpd",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Havardr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.VQdgbGUU93AYOWpd"
+    },
+    {
+      "range": [
+        93,
+        93
+      ],
+      "_id": "61JNciaDjGLXVuBH",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Birgitta",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.61JNciaDjGLXVuBH"
+    },
+    {
+      "range": [
+        94,
+        94
+      ],
+      "_id": "OcSYdq1AFc39KQYl",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Elva",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.OcSYdq1AFc39KQYl"
+    },
+    {
+      "range": [
+        95,
+        95
+      ],
+      "_id": "1mrr7jkGx20dwbXl",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Erlingr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.1mrr7jkGx20dwbXl"
+    },
+    {
+      "range": [
+        96,
+        96
+      ],
+      "_id": "NjGG96S3QXd13IaC",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Erlendur",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.NjGG96S3QXd13IaC"
+    },
+    {
+      "range": [
+        97,
+        97
+      ],
+      "_id": "YxjZJzG7HnTb0jU4",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Regin",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.YxjZJzG7HnTb0jU4"
+    },
+    {
+      "range": [
+        98,
+        98
+      ],
+      "_id": "QG2HOmEtnIPTeXen",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Erik",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.QG2HOmEtnIPTeXen"
+    },
+    {
+      "range": [
+        99,
+        99
+      ],
+      "_id": "2XpFxeYcfaHm9pMj",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ivor",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.2XpFxeYcfaHm9pMj"
+    },
+    {
+      "range": [
+        100,
+        100
+      ],
+      "_id": "ewXUhFez58TNCgpt",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Finnr",
+      "name": "",
+      "_key": "!tables.results!xBtTZG2MrbV3cTDm.ewXUhFez58TNCgpt"
+    }
+  ],
+  "folder": "6LDjydDetvGiejih",
+  "sort": 500000,
+  "_id": "xBtTZG2MrbV3cTDm",
+  "img": "icons/dice/d10black.svg",
+  "description": "",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791161384,
+    "modifiedTime": 1786335347609,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!xBtTZG2MrbV3cTDm"
+}

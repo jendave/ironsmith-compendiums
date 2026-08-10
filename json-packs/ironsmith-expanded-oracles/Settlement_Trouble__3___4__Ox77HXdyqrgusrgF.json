@@ -1,0 +1,1254 @@
+{
+  "name": "Settlement Trouble (3 - 4)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        2
+      ],
+      "_id": "KDxBvNS435auCMFI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystic's power surges uncontrollably",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.KDxBvNS435auCMFI"
+    },
+    {
+      "range": [
+        3,
+        4
+      ],
+      "_id": "M72ZgKAW9reTOJ2Q",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Authoritarian leader",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.M72ZgKAW9reTOJ2Q"
+    },
+    {
+      "range": [
+        5,
+        6
+      ],
+      "_id": "k6z3Std0FC3ifUfh",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Forced labor camps",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.k6z3Std0FC3ifUfh"
+    },
+    {
+      "range": [
+        7,
+        8
+      ],
+      "_id": "WIAKYXEh5KzEixna",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Contest of arms gone wrong",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.WIAKYXEh5KzEixna"
+    },
+    {
+      "range": [
+        9,
+        10
+      ],
+      "_id": "M7noq690VhuaZ6MO",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mine collapse",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.M7noq690VhuaZ6MO"
+    },
+    {
+      "range": [
+        11,
+        12
+      ],
+      "_id": "pQkqHaEiDuo5fIK1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Protection racket",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.pQkqHaEiDuo5fIK1"
+    },
+    {
+      "range": [
+        13,
+        14
+      ],
+      "_id": "Erljp5dQMlQpVSBW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Incoming swarm",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.Erljp5dQMlQpVSBW"
+    },
+    {
+      "range": [
+        15,
+        16
+      ],
+      "_id": "cKyZsgRpC3sfc854",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystical blight",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.cKyZsgRpC3sfc854"
+    },
+    {
+      "range": [
+        17,
+        18
+      ],
+      "_id": "QR9WFLCA4T5a6gyc",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Resources depleted",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.QR9WFLCA4T5a6gyc"
+    },
+    {
+      "range": [
+        19,
+        20
+      ],
+      "_id": "bbP04p0XviuCFJcw",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Consequences of a forsaken vow",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.bbP04p0XviuCFJcw"
+    },
+    {
+      "range": [
+        21,
+        22
+      ],
+      "_id": "kQEGb1L9qRrjB4gq",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Water source dried up",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.kQEGb1L9qRrjB4gq"
+    },
+    {
+      "range": [
+        23,
+        24
+      ],
+      "_id": "HVstxVoKccnzYgPn",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Important object broken",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.HVstxVoKccnzYgPn"
+    },
+    {
+      "range": [
+        25,
+        26
+      ],
+      "_id": "eG53XUSXfpPlebot",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystic declares a dark prophecy",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.eG53XUSXfpPlebot"
+    },
+    {
+      "range": [
+        27,
+        28
+      ],
+      "_id": "7WdeoSCoKPqUM6Kr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Trade route plagued by bandits",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.7WdeoSCoKPqUM6Kr"
+    },
+    {
+      "range": [
+        29,
+        30
+      ],
+      "_id": "XBr2bprcIDKwM6TC",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Trade caravan being ambushed right now",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.XBr2bprcIDKwM6TC"
+    },
+    {
+      "range": [
+        31,
+        32
+      ],
+      "_id": "JkV7Sk3QGDlfIFqZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mob hunts a mystic",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.JkV7Sk3QGDlfIFqZ"
+    },
+    {
+      "range": [
+        33,
+        34
+      ],
+      "_id": "migEkRvTlidiT7oo",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Storm damaged structures",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.migEkRvTlidiT7oo"
+    },
+    {
+      "range": [
+        35,
+        36
+      ],
+      "_id": "Y652YND68sKGqAKG",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dark cult has control",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.Y652YND68sKGqAKG"
+    },
+    {
+      "range": [
+        37,
+        38
+      ],
+      "_id": "wqRfSwUh8KafVSQl",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Area slowly flooding",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.wqRfSwUh8KafVSQl"
+    },
+    {
+      "range": [
+        39,
+        40
+      ],
+      "_id": "i46QAYUAmxpKonYZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Treaty signing interrupted",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.i46QAYUAmxpKonYZ"
+    },
+    {
+      "range": [
+        41,
+        42
+      ],
+      "_id": "gluNuexnH1sAWhv6",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Series of kidnapping",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.gluNuexnH1sAWhv6"
+    },
+    {
+      "range": [
+        43,
+        44
+      ],
+      "_id": "yruO1tFSMBdLIKBi",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Horrors roam the night",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.yruO1tFSMBdLIKBi"
+    },
+    {
+      "range": [
+        45,
+        46
+      ],
+      "_id": "pQjxm28CjmZnm9OI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Herds being hunted",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.pQjxm28CjmZnm9OI"
+    },
+    {
+      "range": [
+        47,
+        48
+      ],
+      "_id": "reldcJjJvxnUzhs3",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Harvest lost",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.reldcJjJvxnUzhs3"
+    },
+    {
+      "range": [
+        49,
+        50
+      ],
+      "_id": "qaL7fpogiZin1WdY",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Forest fire",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.qaL7fpogiZin1WdY"
+    },
+    {
+      "range": [
+        51,
+        52
+      ],
+      "_id": "DSP7zDFwJlnpUTne",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rock formation collapse",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.DSP7zDFwJlnpUTne"
+    },
+    {
+      "range": [
+        53,
+        54
+      ],
+      "_id": "yuV8Lqedy0RjvKrm",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Lack of iron",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.yuV8Lqedy0RjvKrm"
+    },
+    {
+      "range": [
+        55,
+        56
+      ],
+      "_id": "jENnrDMBZLue3GSC",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Winter is early",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.jENnrDMBZLue3GSC"
+    },
+    {
+      "range": [
+        57,
+        58
+      ],
+      "_id": "1DtWd445RfMNYvFv",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "New settlement discovered",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.1DtWd445RfMNYvFv"
+    },
+    {
+      "range": [
+        59,
+        60
+      ],
+      "_id": "SLXvvbMJJJEnIh5X",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Blizzard catches them unprepared",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.SLXvvbMJJJEnIh5X"
+    },
+    {
+      "range": [
+        61,
+        62
+      ],
+      "_id": "bHL5D82s2dyqllmw",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vengeful mystic's curse",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.bHL5D82s2dyqllmw"
+    },
+    {
+      "range": [
+        63,
+        64
+      ],
+      "_id": "61rDKAUJCrmea4wZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sacred object is lost",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.61rDKAUJCrmea4wZ"
+    },
+    {
+      "range": [
+        65,
+        66
+      ],
+      "_id": "gfoMWrFdCL3xANf6",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Religious leader in conflict with overseer",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.gfoMWrFdCL3xANf6"
+    },
+    {
+      "range": [
+        67,
+        68
+      ],
+      "_id": "rY1N0jSSNmnqwkK8",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Zealots in control",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.rY1N0jSSNmnqwkK8"
+    },
+    {
+      "range": [
+        69,
+        70
+      ],
+      "_id": "o4BnyjJkBdyLVkcO",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Town bully",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.o4BnyjJkBdyLVkcO"
+    },
+    {
+      "range": [
+        71,
+        72
+      ],
+      "_id": "tFswgJgEeC4uQGBB",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Residents too infirm to care for themselves",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.tFswgJgEeC4uQGBB"
+    },
+    {
+      "range": [
+        73,
+        74
+      ],
+      "_id": "rV0sFr0TFXUowuUF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sacrifices demanded",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.rV0sFr0TFXUowuUF"
+    },
+    {
+      "range": [
+        75,
+        76
+      ],
+      "_id": "KRhHy9Uqe9YlDOmY",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Turning a blind eye",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.KRhHy9Uqe9YlDOmY"
+    },
+    {
+      "range": [
+        77,
+        78
+      ],
+      "_id": "qGzkZHtMueZ9E8dp",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Allies abandon a cause",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.qGzkZHtMueZ9E8dp"
+    },
+    {
+      "range": [
+        79,
+        80
+      ],
+      "_id": "NsTBT80p9qwkzmP5",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Political schism",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.NsTBT80p9qwkzmP5"
+    },
+    {
+      "range": [
+        81,
+        82
+      ],
+      "_id": "haeqMlXFCOhyuKk3",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ironsworn rejected",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.haeqMlXFCOhyuKk3"
+    },
+    {
+      "range": [
+        83,
+        84
+      ],
+      "_id": "kca4kg6wABNfMEOQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Many here have forsaken vows",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.kca4kg6wABNfMEOQ"
+    },
+    {
+      "range": [
+        85,
+        86
+      ],
+      "_id": "XoA8zrKBPR5cS2cF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Reckless upstart",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.XoA8zrKBPR5cS2cF"
+    },
+    {
+      "range": [
+        87,
+        88
+      ],
+      "_id": "UObG0Z10zRy1pDga",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Firstborn take offense",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.UObG0Z10zRy1pDga"
+    },
+    {
+      "range": [
+        89,
+        90
+      ],
+      "_id": "UCAOc19Rw0x73unV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystic ceremony interrupted",
+      "name": "",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.UCAOc19Rw0x73unV"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "jVtbko4gdyLROyzl",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (3 - 4)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.Ox77HXdyqrgusrgF",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.jVtbko4gdyLROyzl"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "Vu89J2krCk9NQZey",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (3 - 4)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.Ox77HXdyqrgusrgF",
+      "_key": "!tables.results!Ox77HXdyqrgusrgF.Vu89J2krCk9NQZey"
+    }
+  ],
+  "folder": "6B9UAC7H5jYXUrLc",
+  "sort": 0,
+  "_id": "Ox77HXdyqrgusrgF",
+  "img": "icons/dice/d10black.svg",
+  "description": "<p>Use this table to generate a narrative hook for a problem faced by a community. This oracle can help inspire a vow for your character or serve as a prompt for a trouble you encounter when you interact with a settlement.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791160059,
+    "modifiedTime": 1786334895220,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!Ox77HXdyqrgusrgF"
+}

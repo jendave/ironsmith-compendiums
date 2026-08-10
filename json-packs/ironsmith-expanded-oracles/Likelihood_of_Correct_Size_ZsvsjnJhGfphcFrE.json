@@ -3,93 +3,159 @@
   "formula": "1d6",
   "results": [
     {
-      "text": "Likely",
       "range": [
         1,
         1
       ],
       "_id": "9U1TeG0YyaKO5b93",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Likely",
+      "name": "",
       "_key": "!tables.results!ZsvsjnJhGfphcFrE.9U1TeG0YyaKO5b93"
     },
     {
-      "text": "Likely",
       "range": [
         2,
         2
       ],
       "_id": "J5JOL5eXoxDBVq1r",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Likely",
+      "name": "",
       "_key": "!tables.results!ZsvsjnJhGfphcFrE.J5JOL5eXoxDBVq1r"
     },
     {
-      "text": "Almost certain",
       "range": [
         3,
         3
       ],
       "_id": "sx3dbvi0Iel8kRPU",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Almost certain",
+      "name": "",
       "_key": "!tables.results!ZsvsjnJhGfphcFrE.sx3dbvi0Iel8kRPU"
     },
     {
-      "text": "Almost certain",
       "range": [
         4,
         4
       ],
       "_id": "9Ok9AFqjdxfPcAsv",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Almost certain",
+      "name": "",
       "_key": "!tables.results!ZsvsjnJhGfphcFrE.9Ok9AFqjdxfPcAsv"
     },
     {
-      "text": "Almost certain",
       "range": [
         5,
         5
       ],
       "_id": "D3EJEZ7jamfCmVXa",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Almost certain",
+      "name": "",
       "_key": "!tables.results!ZsvsjnJhGfphcFrE.D3EJEZ7jamfCmVXa"
     },
     {
-      "text": "Almost certain",
       "range": [
         6,
         6
       ],
       "_id": "giGvvkiEFpPxjO44",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Almost certain",
+      "name": "",
       "_key": "!tables.results!ZsvsjnJhGfphcFrE.giGvvkiEFpPxjO44"
     }
   ],
@@ -105,17 +171,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.ZsvsjnJhGfphcFrE"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159487,
     "modifiedTime": 1702853478229,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.ZsvsjnJhGfphcFrE",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!ZsvsjnJhGfphcFrE"
 }

@@ -1,0 +1,916 @@
+{
+  "name": "Character Goal (1 - 2)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        3
+      ],
+      "_id": "YAnsnhyLjvdBjyBS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Obtain an object",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.YAnsnhyLjvdBjyBS"
+    },
+    {
+      "range": [
+        4,
+        6
+      ],
+      "_id": "C0sjS5XV9T5u51nV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Make an agreement",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.C0sjS5XV9T5u51nV"
+    },
+    {
+      "range": [
+        7,
+        9
+      ],
+      "_id": "sEULaGA1jXsTicb1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Build a relationship",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.sEULaGA1jXsTicb1"
+    },
+    {
+      "range": [
+        10,
+        12
+      ],
+      "_id": "vBaHsMNwIf0DK9AM",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Undermine a relationship",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.vBaHsMNwIf0DK9AM"
+    },
+    {
+      "range": [
+        13,
+        15
+      ],
+      "_id": "tRAaiDm5siNFNQnm",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Seek a truth",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.tRAaiDm5siNFNQnm"
+    },
+    {
+      "range": [
+        16,
+        18
+      ],
+      "_id": "lcnaabGJO3XVl65g",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Pay a debt",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.lcnaabGJO3XVl65g"
+    },
+    {
+      "range": [
+        19,
+        21
+      ],
+      "_id": "xtsg42ocVvaW3NgW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Refute a falsehood",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.xtsg42ocVvaW3NgW"
+    },
+    {
+      "range": [
+        22,
+        24
+      ],
+      "_id": "WDiz2l5wC1Pmvez1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Harm a rival",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.WDiz2l5wC1Pmvez1"
+    },
+    {
+      "range": [
+        25,
+        27
+      ],
+      "_id": "lMVAX8iZbfWspo55",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cure an ill",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.lMVAX8iZbfWspo55"
+    },
+    {
+      "range": [
+        28,
+        30
+      ],
+      "_id": "M2qkQwi4oafGTXWA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Find a person",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.M2qkQwi4oafGTXWA"
+    },
+    {
+      "range": [
+        31,
+        33
+      ],
+      "_id": "zYjdS4afxgu6BGQs",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Find a home",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.zYjdS4afxgu6BGQs"
+    },
+    {
+      "range": [
+        34,
+        36
+      ],
+      "_id": "66DE4KQIIsSIRCZM",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Seize power",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.66DE4KQIIsSIRCZM"
+    },
+    {
+      "range": [
+        37,
+        39
+      ],
+      "_id": "xHRm29sKQANdK3bK",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Restore a relationship",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.xHRm29sKQANdK3bK"
+    },
+    {
+      "range": [
+        40,
+        42
+      ],
+      "_id": "FlUVwqeejR8yCbXE",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Create an item",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.FlUVwqeejR8yCbXE"
+    },
+    {
+      "range": [
+        43,
+        45
+      ],
+      "_id": "JWmCoHRZePFYc4kA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Travel to a place",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.JWmCoHRZePFYc4kA"
+    },
+    {
+      "range": [
+        46,
+        48
+      ],
+      "_id": "IBcNtBZzswi3g2CC",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Secure provisions",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.IBcNtBZzswi3g2CC"
+    },
+    {
+      "range": [
+        49,
+        51
+      ],
+      "_id": "ufhETGTViMnfAuU2",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rebel against power",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.ufhETGTViMnfAuU2"
+    },
+    {
+      "range": [
+        52,
+        54
+      ],
+      "_id": "O64QCmfk457XGK9Q",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Collect a debt",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.O64QCmfk457XGK9Q"
+    },
+    {
+      "range": [
+        55,
+        57
+      ],
+      "_id": "DIL4DWv2p7hqagJ0",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Protect a secret",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.DIL4DWv2p7hqagJ0"
+    },
+    {
+      "range": [
+        58,
+        60
+      ],
+      "_id": "IXCh8nOWszHeiUS0",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Spread faith",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.IXCh8nOWszHeiUS0"
+    },
+    {
+      "range": [
+        61,
+        63
+      ],
+      "_id": "QCZJd0EA3bZnLKzy",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Enrich themselves",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.QCZJd0EA3bZnLKzy"
+    },
+    {
+      "range": [
+        64,
+        66
+      ],
+      "_id": "j3JclshYYrfoZmOS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Protect a person",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.j3JclshYYrfoZmOS"
+    },
+    {
+      "range": [
+        67,
+        69
+      ],
+      "_id": "fjzJSSzfZBzhV6Ek",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Protect the status quo",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.fjzJSSzfZBzhV6Ek"
+    },
+    {
+      "range": [
+        70,
+        72
+      ],
+      "_id": "S9SxDQ2eH1T97Quj",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Advance status",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.S9SxDQ2eH1T97Quj"
+    },
+    {
+      "range": [
+        73,
+        75
+      ],
+      "_id": "fTTLixVt7bfipW9h",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Defend a place",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.fTTLixVt7bfipW9h"
+    },
+    {
+      "range": [
+        76,
+        78
+      ],
+      "_id": "26RaFiEcg8oVRjPS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Avenge a wrong",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.26RaFiEcg8oVRjPS"
+    },
+    {
+      "range": [
+        79,
+        81
+      ],
+      "_id": "EczF3UTt5DgsAXkT",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Fulfill a duty",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.EczF3UTt5DgsAXkT"
+    },
+    {
+      "range": [
+        82,
+        84
+      ],
+      "_id": "tkk7r8gBBRRhhYJS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gain knowledge",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.tkk7r8gBBRRhhYJS"
+    },
+    {
+      "range": [
+        85,
+        87
+      ],
+      "_id": "pcn9G6N5nqLDs5Nw",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Prove worthiness",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.pcn9G6N5nqLDs5Nw"
+    },
+    {
+      "range": [
+        88,
+        90
+      ],
+      "_id": "dGB6gUlsSELofnLD",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Find redemption",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.dGB6gUlsSELofnLD"
+    },
+    {
+      "range": [
+        91,
+        92
+      ],
+      "_id": "fTkNUsKSjqQUyKRP",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Escape from something",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.fTkNUsKSjqQUyKRP"
+    },
+    {
+      "range": [
+        93,
+        95
+      ],
+      "_id": "YkrskpwhFmO8V0oK",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Resolve a dispute",
+      "name": "",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.YkrskpwhFmO8V0oK"
+    },
+    {
+      "range": [
+        96,
+        100
+      ],
+      "_id": "TqFidmoabvrZ3DmS",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Goal (1 - 2)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.yFfQTBg7tyc72s4m",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.TqFidmoabvrZ3DmS"
+    },
+    {
+      "range": [
+        96,
+        100
+      ],
+      "_id": "VbozvlLInrXO4ObW",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Goal (1 - 2)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.yFfQTBg7tyc72s4m",
+      "_key": "!tables.results!yFfQTBg7tyc72s4m.VbozvlLInrXO4ObW"
+    }
+  ],
+  "folder": "RwdM0k88MkirBvKa",
+  "sort": -100000,
+  "_id": "yFfQTBg7tyc72s4m",
+  "img": "icons/dice/d10black.svg",
+  "description": "<p>Use this oracle to define the primary motivation of an NPC or a faction. It can also be used to kick-off a personal quest for your own character.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791160128,
+    "modifiedTime": 1786335291107,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!yFfQTBg7tyc72s4m"
+}

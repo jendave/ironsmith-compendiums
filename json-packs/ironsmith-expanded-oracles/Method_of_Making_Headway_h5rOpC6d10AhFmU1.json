@@ -3,153 +3,263 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "What physical objects need to be gathered or protected?",
       "range": [
         1,
         10
       ],
       "_id": "RdSw3j5ZAfZb3w8n",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What physical objects need to be gathered or protected?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.RdSw3j5ZAfZb3w8n"
     },
     {
-      "text": "What new relationships must be forged, tested or broken?",
       "range": [
         11,
         20
       ],
       "_id": "57vyawtiHfDo2yQb",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What new relationships must be forged, tested or broken?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.57vyawtiHfDo2yQb"
     },
     {
-      "text": "What help needs to be gathered (such as skilled craftspeople or master mystics)?",
       "range": [
         21,
         30
       ],
       "_id": "bV7qU1Xf6o9yszzI",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What help needs to be gathered (such as skilled craftspeople or master mystics)?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.bV7qU1Xf6o9yszzI"
     },
     {
-      "text": "How can you mitigate the immediate consequences of actions taken so far in the conflict?",
       "range": [
         31,
         40
       ],
       "_id": "Lg37HgVmccdpv7oX",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "How can you mitigate the immediate consequences of actions taken so far in the conflict?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.Lg37HgVmccdpv7oX"
     },
     {
-      "text": "How can you implement a plan to prevent this conflict from happening again?",
       "range": [
         41,
         50
       ],
       "_id": "7BEf8En46Lp6WKpG",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "How can you implement a plan to prevent this conflict from happening again?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.7BEf8En46Lp6WKpG"
     },
     {
-      "text": "What surrounding communities need to be informed of this conflict for their own safety?",
       "range": [
         51,
         60
       ],
       "_id": "VVWZ9Y0zVF5ldohd",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What surrounding communities need to be informed of this conflict for their own safety?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.VVWZ9Y0zVF5ldohd"
     },
     {
-      "text": "What motives need to be understood or expectations need to be met in order to facilitate progress?",
       "range": [
         61,
         70
       ],
       "_id": "NnwES5AlMYBO2ysQ",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What motives need to be understood or expectations need to be met in order to facilitate progress?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.NnwES5AlMYBO2ysQ"
     },
     {
-      "text": "What are the implications of this conflict being resolved?  What new problems will that make?",
       "range": [
         71,
         80
       ],
       "_id": "15tWaNtomiOqgt0d",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What are the implications of this conflict being resolved?  What new problems will that make?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.15tWaNtomiOqgt0d"
     },
     {
-      "text": "What restitution or recompense need to be made?",
       "range": [
         81,
         90
       ],
       "_id": "0mJtw2yGXheSV932",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "What restitution or recompense need to be made?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.0mJtw2yGXheSV932"
     },
     {
-      "text": "In what way can a compromise be made?  Or in what way can all sides lose the least?",
       "range": [
         91,
         100
       ],
       "_id": "AupF508NWHwXVzzW",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "In what way can a compromise be made?  Or in what way can all sides lose the least?",
+      "name": "",
       "_key": "!tables.results!h5rOpC6d10AhFmU1.AupF508NWHwXVzzW"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.h5rOpC6d10AhFmU1"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159030,
     "modifiedTime": 1702860190509,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.h5rOpC6d10AhFmU1",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!h5rOpC6d10AhFmU1"
 }

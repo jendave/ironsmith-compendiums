@@ -31,12 +31,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "12.331",
+        "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.25.0",
         "createdTime": null,
         "modifiedTime": 1741197200393,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg"
+        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "exportSource": null
       },
       "_key": "!actors.items!VRALqlkbJz6GuqkB.DCchL0z4pPWdXT4L"
     }
@@ -44,13 +45,7 @@
   "effects": [],
   "folder": "ZErbaYomHilUkSak",
   "flags": {
-    "core": {},
-    "exportSource": {
-      "world": "starforged-development",
-      "system": "foundry-ironsworn",
-      "coreVersion": "12.331",
-      "systemVersion": "1.25.0"
-    }
+    "core": {}
   },
   "system": {
     "dfid": ""
@@ -141,17 +136,30 @@
         "texture": null
       }
     },
-    "hexagonalShape": 0
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null
   },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "12.331",
+    "coreVersion": "13.351",
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.25.0",
     "createdTime": 1741195800518,
     "modifiedTime": 1741195800518,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg"
+    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "exportSource": {
+      "worldId": "starforged-development",
+      "uuid": null,
+      "coreVersion": "12.331",
+      "systemId": "foundry-ironsworn",
+      "systemVersion": "1.25.0"
+    }
   },
   "ownership": {
     "default": 0,

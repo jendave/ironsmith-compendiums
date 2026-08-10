@@ -1,0 +1,1254 @@
+{
+  "name": "Settlement Trouble (5 - 6)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        2
+      ],
+      "_id": "xYSelLX6SFvLwSyS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Falling star lands explosively",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.xYSelLX6SFvLwSyS"
+    },
+    {
+      "range": [
+        3,
+        4
+      ],
+      "_id": "CSUv1MFK525AJHBc",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Large creature burrows under structures",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.CSUv1MFK525AJHBc"
+    },
+    {
+      "range": [
+        5,
+        6
+      ],
+      "_id": "OgyhaGpmqGTx6D56",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Epic beast on the move",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.OgyhaGpmqGTx6D56"
+    },
+    {
+      "range": [
+        7,
+        8
+      ],
+      "_id": "vhlywqYBaVgk6p97",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bounty hunter seeks an innocent",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.vhlywqYBaVgk6p97"
+    },
+    {
+      "range": [
+        9,
+        10
+      ],
+      "_id": "h33A5cmht42E3EDY",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Strange formation carved in the hillside",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.h33A5cmht42E3EDY"
+    },
+    {
+      "range": [
+        11,
+        12
+      ],
+      "_id": "zwaq8kkxMpa2VHeE",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Local graveyard has been desecrated",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.zwaq8kkxMpa2VHeE"
+    },
+    {
+      "range": [
+        13,
+        14
+      ],
+      "_id": "yRa67wImy47b5Qye",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Celestial event causes hysteria",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.yRa67wImy47b5Qye"
+    },
+    {
+      "range": [
+        15,
+        16
+      ],
+      "_id": "04QEW28sxTXxXWhX",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Game hunters injured",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.04QEW28sxTXxXWhX"
+    },
+    {
+      "range": [
+        17,
+        18
+      ],
+      "_id": "AdWU6X4VS6monub8",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cavern of creatures unearthed",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.AdWU6X4VS6monub8"
+    },
+    {
+      "range": [
+        19,
+        20
+      ],
+      "_id": "esSSjjkL8u2eCp9Z",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Inexplicable deaths",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.esSSjjkL8u2eCp9Z"
+    },
+    {
+      "range": [
+        21,
+        22
+      ],
+      "_id": "yNihhrhGBKqLeNeY",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Need to create safe trade route",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.yNihhrhGBKqLeNeY"
+    },
+    {
+      "range": [
+        23,
+        24
+      ],
+      "_id": "25IZOzkUSHjXSgmG",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Truce threatened",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.25IZOzkUSHjXSgmG"
+    },
+    {
+      "range": [
+        25,
+        26
+      ],
+      "_id": "1i4rYr5P6wGgTn5y",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Elaborate hoax",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.1i4rYr5P6wGgTn5y"
+    },
+    {
+      "range": [
+        27,
+        28
+      ],
+      "_id": "hgE2cFTra6Zl9aa0",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Collapsed bridge",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.hgE2cFTra6Zl9aa0"
+    },
+    {
+      "range": [
+        29,
+        30
+      ],
+      "_id": "nH0Dhfgpyye70aQR",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ancestral weapon lost",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.nH0Dhfgpyye70aQR"
+    },
+    {
+      "range": [
+        31,
+        32
+      ],
+      "_id": "JZT9jwPD0XG4421q",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Pillar of iron discovered",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.JZT9jwPD0XG4421q"
+    },
+    {
+      "range": [
+        33,
+        34
+      ],
+      "_id": "cnnHI1kkutToDNwr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rune-covered monolith has appeared",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.cnnHI1kkutToDNwr"
+    },
+    {
+      "range": [
+        35,
+        36
+      ],
+      "_id": "3CzUt1B6JH5YxJUr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Permafrost spreading",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.3CzUt1B6JH5YxJUr"
+    },
+    {
+      "range": [
+        37,
+        38
+      ],
+      "_id": "I9rBfzCxFOxVLkN8",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Livestock on the loose",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.I9rBfzCxFOxVLkN8"
+    },
+    {
+      "range": [
+        39,
+        40
+      ],
+      "_id": "PPE2aDyiRyyCiUMm",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Citizens trapped in the wilderness",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.PPE2aDyiRyyCiUMm"
+    },
+    {
+      "range": [
+        41,
+        42
+      ],
+      "_id": "kSU1OXAkjGBPjF8E",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Animal traps have been destroyed",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.kSU1OXAkjGBPjF8E"
+    },
+    {
+      "range": [
+        43,
+        44
+      ],
+      "_id": "namcmVMOrBMlDhkP",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystic trapped in the throes of a ritual",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.namcmVMOrBMlDhkP"
+    },
+    {
+      "range": [
+        45,
+        46
+      ],
+      "_id": "glbcs3kPj1PRrW3E",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "All the children have disappeared",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.glbcs3kPj1PRrW3E"
+    },
+    {
+      "range": [
+        47,
+        48
+      ],
+      "_id": "8bTsjTC7ORbSYW6e",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rebuilding from a recent battle",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.8bTsjTC7ORbSYW6e"
+    },
+    {
+      "range": [
+        49,
+        50
+      ],
+      "_id": "IDNr6dZ7rP4E6PR8",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Citizen who was lost returns but can't speak",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.IDNr6dZ7rP4E6PR8"
+    },
+    {
+      "range": [
+        51,
+        52
+      ],
+      "_id": "5YKuuyQq0FCX6gQP",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Pack of hunting animals",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.5YKuuyQq0FCX6gQP"
+    },
+    {
+      "range": [
+        53,
+        54
+      ],
+      "_id": "VuIxjJB2xCcNtYXS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Grief-stricken over significant loss",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.VuIxjJB2xCcNtYXS"
+    },
+    {
+      "range": [
+        55,
+        56
+      ],
+      "_id": "mKJ63lnsCrzygmNF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Untrusted criminal seeks redemption",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.mKJ63lnsCrzygmNF"
+    },
+    {
+      "range": [
+        57,
+        58
+      ],
+      "_id": "K5mfDTrYfsfUVcRu",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Settlement's chief defender has died",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.K5mfDTrYfsfUVcRu"
+    },
+    {
+      "range": [
+        59,
+        60
+      ],
+      "_id": "qie8IEcBmWCOYHm1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sinkhole damages settlement",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.qie8IEcBmWCOYHm1"
+    },
+    {
+      "range": [
+        61,
+        62
+      ],
+      "_id": "XbByCXYzJoeKbNJe",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Surge of refugees",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.XbByCXYzJoeKbNJe"
+    },
+    {
+      "range": [
+        63,
+        64
+      ],
+      "_id": "gSHduiiHmAVDoJHr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sickness hits livestock",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.gSHduiiHmAVDoJHr"
+    },
+    {
+      "range": [
+        65,
+        66
+      ],
+      "_id": "xnjSV9VGZ1zvcl0c",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Stampede",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.xnjSV9VGZ1zvcl0c"
+    },
+    {
+      "range": [
+        67,
+        68
+      ],
+      "_id": "S6yz5yqvKrOxnp4v",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vermin infestation",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.S6yz5yqvKrOxnp4v"
+    },
+    {
+      "range": [
+        69,
+        70
+      ],
+      "_id": "nUogGxhukuSJ0PQy",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Water source poisoned",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.nUogGxhukuSJ0PQy"
+    },
+    {
+      "range": [
+        71,
+        72
+      ],
+      "_id": "KiQAy2RktHeru1gU",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Crops are ablaze",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.KiQAy2RktHeru1gU"
+    },
+    {
+      "range": [
+        73,
+        74
+      ],
+      "_id": "p67NtB0IT8AEeZO7",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dueling mystics",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.p67NtB0IT8AEeZO7"
+    },
+    {
+      "range": [
+        75,
+        76
+      ],
+      "_id": "aYxXYQoLqMn63bHa",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Forced to quarter bandits",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.aYxXYQoLqMn63bHa"
+    },
+    {
+      "range": [
+        77,
+        78
+      ],
+      "_id": "mapttPNC3m198yAQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Leader has been poisoned",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.mapttPNC3m198yAQ"
+    },
+    {
+      "range": [
+        79,
+        80
+      ],
+      "_id": "AUZOKLqPasOJ3Jzz",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Assassination attempt on leader",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.AUZOKLqPasOJ3Jzz"
+    },
+    {
+      "range": [
+        81,
+        82
+      ],
+      "_id": "fAnQryWkfZgEkHXt",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Smithing forge destroyed",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.fAnQryWkfZgEkHXt"
+    },
+    {
+      "range": [
+        83,
+        84
+      ],
+      "_id": "g3xOkw2mc9Ejo0CF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Beacon fires go out",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.g3xOkw2mc9Ejo0CF"
+    },
+    {
+      "range": [
+        85,
+        86
+      ],
+      "_id": "SS0XIvfWLh3JOdVO",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Need impartial judge for a trial",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.SS0XIvfWLh3JOdVO"
+    },
+    {
+      "range": [
+        87,
+        88
+      ],
+      "_id": "MDUnMgQMgbb5a1XV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Territory dispute",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.MDUnMgQMgbb5a1XV"
+    },
+    {
+      "range": [
+        89,
+        90
+      ],
+      "_id": "yLQeX7oTduE2IKwx",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Supplies stolen",
+      "name": "",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.yLQeX7oTduE2IKwx"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "zWoftQNI9eWkSHTX",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (5 - 6)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.KNPxDJkiX6910Isy",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.zWoftQNI9eWkSHTX"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "h3air5vRDUkLdX09",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (5 - 6)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.KNPxDJkiX6910Isy",
+      "_key": "!tables.results!KNPxDJkiX6910Isy.h3air5vRDUkLdX09"
+    }
+  ],
+  "folder": "6B9UAC7H5jYXUrLc",
+  "sort": 50000,
+  "_id": "KNPxDJkiX6910Isy",
+  "img": "icons/dice/d10black.svg",
+  "description": "<p>Use this table to generate a narrative hook for a problem faced by a community. This oracle can help inspire a vow for your character or serve as a prompt for a trouble you encounter when you interact with a settlement.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791160073,
+    "modifiedTime": 1786334900425,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!KNPxDJkiX6910Isy"
+}

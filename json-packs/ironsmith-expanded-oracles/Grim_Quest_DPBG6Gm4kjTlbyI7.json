@@ -3,153 +3,263 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Aid those who are suffering",
       "range": [
         1,
         1
       ],
       "_id": "AfwgwYien0alZznA",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Aid those who are suffering",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.AfwgwYien0alZznA"
     },
     {
-      "text": "Atone for wrongs committed",
       "range": [
         2,
         2
       ],
       "_id": "MkPeFnmbwoUFBacL",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Atone for wrongs committed",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.MkPeFnmbwoUFBacL"
     },
     {
-      "text": "Avenge those who were wronged",
       "range": [
         3,
         3
       ],
       "_id": "Ock6ZtU4A1mzydfc",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Avenge those who were wronged",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.Ock6ZtU4A1mzydfc"
     },
     {
-      "text": "Battle the devouring darkness",
       "range": [
         4,
         4
       ],
       "_id": "QE61eyDkEEgkeMVe",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Battle the devouring darkness",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.QE61eyDkEEgkeMVe"
     },
     {
-      "text": "Defend those who are weak",
       "range": [
         5,
         5
       ],
       "_id": "FryPXWPqvjPf8o1X",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Defend those who are weak",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.FryPXWPqvjPf8o1X"
     },
     {
-      "text": "Dismantle that which empowers evil",
       "range": [
         6,
         6
       ],
       "_id": "RLAjuoLKWXIUSTNp",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dismantle that which empowers evil",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.RLAjuoLKWXIUSTNp"
     },
     {
-      "text": "Preserve that which provides succor",
       "range": [
         7,
         7
       ],
       "_id": "pr28DJPSZdgBZMTH",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Preserve that which provides succor",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.pr28DJPSZdgBZMTH"
     },
     {
-      "text": "Rebel against those who oppress",
       "range": [
         8,
         8
       ],
       "_id": "mmzwD782X6sLRcmP",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rebel against those who oppress",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.mmzwD782X6sLRcmP"
     },
     {
-      "text": "Recover that which was lost",
       "range": [
         9,
         9
       ],
       "_id": "2J4UOhuuGwHIx1ep",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Recover that which was lost",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.2J4UOhuuGwHIx1ep"
     },
     {
-      "text": "Rescue the innocent in distress",
       "range": [
         10,
         10
       ],
       "_id": "RoQQJkBfADtUBIBh",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rescue the innocent in distress",
+      "name": "",
       "_key": "!tables.results!DPBG6Gm4kjTlbyI7.RoQQJkBfADtUBIBh"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.DPBG6Gm4kjTlbyI7"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791158965,
     "modifiedTime": 1702851830152,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.DPBG6Gm4kjTlbyI7",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!DPBG6Gm4kjTlbyI7"
 }

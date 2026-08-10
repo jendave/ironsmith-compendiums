@@ -3,93 +3,159 @@
   "formula": "1d6",
   "results": [
     {
-      "text": "Ally or rival from your past",
       "range": [
         1,
         1
       ],
       "_id": "9IQnBJb1g2TQci1h",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ally or rival from your past",
+      "name": "",
       "_key": "!tables.results!tuoHH10URIXcc0x2.9IQnBJb1g2TQci1h"
     },
     {
-      "text": "Firstborn",
       "range": [
         2,
         2
       ],
       "_id": "KRqgXDmDzunbQ19k",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Firstborn",
+      "name": "",
       "_key": "!tables.results!tuoHH10URIXcc0x2.KRqgXDmDzunbQ19k"
     },
     {
-      "text": "Beast or Horror",
       "range": [
         3,
         3
       ],
       "_id": "5XqoNJmsTpG7T0br",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Beast or Horror",
+      "name": "",
       "_key": "!tables.results!tuoHH10URIXcc0x2.5XqoNJmsTpG7T0br"
     },
     {
-      "text": "Mystic or Zealot",
       "range": [
         4,
         4
       ],
       "_id": "k3PO55S5AqQQ5JaI",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystic or Zealot",
+      "name": "",
       "_key": "!tables.results!tuoHH10URIXcc0x2.k3PO55S5AqQQ5JaI"
     },
     {
-      "text": "Warrior or Hunter",
       "range": [
         5,
         5
       ],
       "_id": "T9FWrqmYSLfUAqdv",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Warrior or Hunter",
+      "name": "",
       "_key": "!tables.results!tuoHH10URIXcc0x2.T9FWrqmYSLfUAqdv"
     },
     {
-      "text": "Craftsman or Civilian",
       "range": [
         6,
         6
       ],
       "_id": "yRclgODmYS2BtqMG",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Craftsman or Civilian",
+      "name": "",
       "_key": "!tables.results!tuoHH10URIXcc0x2.yRclgODmYS2BtqMG"
     }
   ],
@@ -105,17 +171,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.tuoHH10URIXcc0x2"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159359,
     "modifiedTime": 1702852231730,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.tuoHH10URIXcc0x2",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!tuoHH10URIXcc0x2"
 }

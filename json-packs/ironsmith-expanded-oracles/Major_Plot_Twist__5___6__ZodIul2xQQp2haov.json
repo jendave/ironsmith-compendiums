@@ -3,269 +3,497 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "You are accused of a crime and being hunted.",
       "range": [
         1,
         5
       ],
       "_id": "INfRu4c1qzbcjAp6",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You are accused of a crime and being hunted.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.INfRu4c1qzbcjAp6"
     },
     {
-      "text": "An unexpected guardian impedes your progress until appeased, circumvented, or defeated.",
       "range": [
         6,
         10
       ],
       "_id": "f63WJ5I2mxWkDyry",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An unexpected guardian impedes your progress until appeased, circumvented, or defeated.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.f63WJ5I2mxWkDyry"
     },
     {
-      "text": "Innocent lives are now in danger due to your actions.",
       "range": [
         11,
         15
       ],
       "_id": "aY3zuYCdKV1cS9jk",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Innocent lives are now in danger due to your actions.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.aY3zuYCdKV1cS9jk"
     },
     {
-      "text": "Rumors spread which ruin your reputation.",
       "range": [
         16,
         20
       ],
       "_id": "yQQVF73WNJSDpro1",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rumors spread which ruin your reputation.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.yQQVF73WNJSDpro1"
     },
     {
-      "text": "A tactical advantage is lost.",
       "range": [
         21,
         25
       ],
       "_id": "mp5H3EyYDXL8CPWR",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A tactical advantage is lost.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.mp5H3EyYDXL8CPWR"
     },
     {
-      "text": "Something you thought false is revealed to be true.",
       "range": [
         26,
         30
       ],
       "_id": "g8Yj0l11c27LAAb2",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Something you thought false is revealed to be true.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.g8Yj0l11c27LAAb2"
     },
     {
-      "text": "You are separated from an ally, friend, or companion in a troubling way.",
       "range": [
         31,
         35
       ],
       "_id": "XdEeyE4itnrbZr4j",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You are separated from an ally, friend, or companion in a troubling way.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.XdEeyE4itnrbZr4j"
     },
     {
-      "text": "A trap or circumstance of the environment forces you to work with the enemy to survive.",
       "range": [
         36,
         40
       ],
       "_id": "8zMH6X9oJUALBnoo",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A trap or circumstance of the environment forces you to work with the enemy to survive.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.8zMH6X9oJUALBnoo"
     },
     {
-      "text": "An action is much more effective than you anticipated which complicates the situation.",
       "range": [
         41,
         45
       ],
       "_id": "lrCsdwCbPx7oVqZ3",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An action is much more effective than you anticipated which complicates the situation.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.lrCsdwCbPx7oVqZ3"
     },
     {
-      "text": "You discover the next destination on your journey is considered off limits by local custom and travel there could cause friction.",
       "range": [
         46,
         50
       ],
       "_id": "Vt1exCm1RNso37si",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You discover the next destination on your journey is considered off limits by local custom and travel there could cause friction.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.Vt1exCm1RNso37si"
     },
     {
-      "text": "You draw attention to yourself in a troubling way.",
       "range": [
         51,
         55
       ],
       "_id": "6UJgzu2Rtol0aWYo",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You draw attention to yourself in a troubling way.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.6UJgzu2Rtol0aWYo"
     },
     {
-      "text": "An action takes much more time than anticipated causing you to meet someone or something best avoided.",
       "range": [
         56,
         60
       ],
       "_id": "R6lM0QKA04dLNoRc",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An action takes much more time than anticipated causing you to meet someone or something best avoided.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.R6lM0QKA04dLNoRc"
     },
     {
-      "text": "An ally, friend, or companion is unexpectedly injured.",
       "range": [
         61,
         65
       ],
       "_id": "UAncZWDyjY4qCBAg",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An ally, friend, or companion is unexpectedly injured.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.UAncZWDyjY4qCBAg"
     },
     {
-      "text": "You are made to look the fool.",
       "range": [
         66,
         70
       ],
       "_id": "V65gDLrcfvIi59B3",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You are made to look the fool.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.V65gDLrcfvIi59B3"
     },
     {
-      "text": "You lose significant support for your cause.",
       "range": [
         71,
         75
       ],
       "_id": "6ptePqIEzwDO8a2F",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You lose significant support for your cause.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.6ptePqIEzwDO8a2F"
     },
     {
-      "text": "Something you wanted to remain hidden is revealed.",
       "range": [
         76,
         80
       ],
       "_id": "Z9QwiteRVe2Fstzm",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Something you wanted to remain hidden is revealed.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.Z9QwiteRVe2Fstzm"
     },
     {
-      "text": "Your actions were witnessed and interpreted in a detrimental way.",
       "range": [
         81,
         85
       ],
       "_id": "gfkAk0XuUIGBcfZW",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Your actions were witnessed and interpreted in a detrimental way.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.gfkAk0XuUIGBcfZW"
     },
     {
-      "text": "A new ally appears and forcefully takes charge of the situation doing more harm than good.",
       "range": [
         86,
         90
       ],
       "_id": "4tlgiSchKFdASVcE",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A new ally appears and forcefully takes charge of the situation doing more harm than good.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.4tlgiSchKFdASVcE"
     },
     {
-      "text": "A friend, ally, or companion is accused of a crime and being hunted.",
       "range": [
         91,
         95
       ],
       "_id": "eH2HmiSNV9XW971f",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A friend, ally, or companion is accused of a crime and being hunted.",
+      "name": "",
+      "img": null,
       "_key": "!tables.results!ZodIul2xQQp2haov.eH2HmiSNV9XW971f"
     },
     {
@@ -335,17 +563,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.ZodIul2xQQp2haov"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.4",
-    "coreVersion": "11.309",
+    "coreVersion": "13.351",
     "createdTime": 1695791161663,
     "modifiedTime": 1695962283311,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "compendiumSource": "RollTable.ZodIul2xQQp2haov",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!ZodIul2xQQp2haov"
 }

@@ -3,93 +3,159 @@
   "formula": "1d6",
   "results": [
     {
-      "text": "Quirk",
       "range": [
         1,
         1
       ],
       "_id": "fHVht1n2wp6TMivz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Quirk",
+      "name": "",
       "_key": "!tables.results!Ji5qZAxZoO2VIBKy.fHVht1n2wp6TMivz"
     },
     {
-      "text": "Fear",
       "range": [
         2,
         2
       ],
       "_id": "YKrGtEf2O8a2rdDD",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Fear",
+      "name": "",
       "_key": "!tables.results!Ji5qZAxZoO2VIBKy.YKrGtEf2O8a2rdDD"
     },
     {
-      "text": "Compulsion",
       "range": [
         3,
         3
       ],
       "_id": "TgrrthPqYKc0IjGP",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Compulsion",
+      "name": "",
       "_key": "!tables.results!Ji5qZAxZoO2VIBKy.TgrrthPqYKc0IjGP"
     },
     {
-      "text": "Physical Signs",
       "range": [
         4,
         4
       ],
       "_id": "u3xdTkAXbH6q8h7C",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Physical Signs",
+      "name": "",
       "_key": "!tables.results!Ji5qZAxZoO2VIBKy.u3xdTkAXbH6q8h7C"
     },
     {
-      "text": "Supernatural Signs",
       "range": [
         5,
         5
       ],
       "_id": "dgAhMHAp1ix7fJEG",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Supernatural Signs",
+      "name": "",
       "_key": "!tables.results!Ji5qZAxZoO2VIBKy.dgAhMHAp1ix7fJEG"
     },
     {
-      "text": "Typical NPC Reaction",
       "range": [
         6,
         6
       ],
       "_id": "EbPOIvSERa67LC8p",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Typical NPC Reaction",
+      "name": "",
       "_key": "!tables.results!Ji5qZAxZoO2VIBKy.EbPOIvSERa67LC8p"
     }
   ],
@@ -105,17 +171,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.Ji5qZAxZoO2VIBKy"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791158346,
     "modifiedTime": 1702851640747,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.Ji5qZAxZoO2VIBKy",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!Ji5qZAxZoO2VIBKy"
 }

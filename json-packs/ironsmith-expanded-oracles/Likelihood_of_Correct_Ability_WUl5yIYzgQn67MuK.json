@@ -3,93 +3,159 @@
   "formula": "1d6",
   "results": [
     {
-      "text": "Small chance",
       "range": [
         1,
         1
       ],
       "_id": "dhv1dzpx7ccT6vpD",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Small chance",
+      "name": "",
       "_key": "!tables.results!WUl5yIYzgQn67MuK.dhv1dzpx7ccT6vpD"
     },
     {
-      "text": "Unlikely",
       "range": [
         2,
         2
       ],
       "_id": "5wgwXHnoi8nwOGvm",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Unlikely",
+      "name": "",
       "_key": "!tables.results!WUl5yIYzgQn67MuK.5wgwXHnoi8nwOGvm"
     },
     {
-      "text": "50/50",
       "range": [
         3,
         3
       ],
       "_id": "njnMSMAT1AM3mWze",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "50/50",
+      "name": "",
       "_key": "!tables.results!WUl5yIYzgQn67MuK.njnMSMAT1AM3mWze"
     },
     {
-      "text": "Likely",
       "range": [
         4,
         4
       ],
       "_id": "40GruRrCwSCRI08P",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Likely",
+      "name": "",
       "_key": "!tables.results!WUl5yIYzgQn67MuK.40GruRrCwSCRI08P"
     },
     {
-      "text": "Almost certain",
       "range": [
         5,
         5
       ],
       "_id": "IvhnzY9MgoNrKYV3",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Almost certain",
+      "name": "",
       "_key": "!tables.results!WUl5yIYzgQn67MuK.IvhnzY9MgoNrKYV3"
     },
     {
-      "text": "Almost certain",
       "range": [
         6,
         6
       ],
       "_id": "SwHkAXU4yiwDcY32",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Almost certain",
+      "name": "",
       "_key": "!tables.results!WUl5yIYzgQn67MuK.SwHkAXU4yiwDcY32"
     }
   ],
@@ -105,17 +171,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.WUl5yIYzgQn67MuK"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159516,
     "modifiedTime": 1702853462584,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.WUl5yIYzgQn67MuK",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!WUl5yIYzgQn67MuK"
 }

@@ -3,153 +3,263 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Hunting party",
       "range": [
         1,
         1
       ],
       "_id": "gmaCa2blB0GsF9Q7",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Hunting party",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.gmaCa2blB0GsF9Q7"
     },
     {
-      "text": "Setting traps",
       "range": [
         2,
         2
       ],
       "_id": "6MZNFrVqt5simRta",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Setting traps",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.6MZNFrVqt5simRta"
     },
     {
-      "text": "Luring it away",
       "range": [
         3,
         3
       ],
       "_id": "z9ff6BJu8SgnGmTR",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Luring it away",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.z9ff6BJu8SgnGmTR"
     },
     {
-      "text": "Scaring it off",
       "range": [
         4,
         4
       ],
       "_id": "whmWZqbQmNBp2yUj",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Scaring it off",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.whmWZqbQmNBp2yUj"
     },
     {
-      "text": "Destroying its nest or lair",
       "range": [
         5,
         5
       ],
       "_id": "t0NB8HUUcLfSdR6F",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Destroying its nest or lair",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.t0NB8HUUcLfSdR6F"
     },
     {
-      "text": "Poisoning its food",
       "range": [
         6,
         6
       ],
       "_id": "BnI58qpw38HiqVG6",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Poisoning its food",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.BnI58qpw38HiqVG6"
     },
     {
-      "text": "Destroying its food supply",
       "range": [
         7,
         7
       ],
       "_id": "wAH6SGI0LVaAoPnj",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Destroying its food supply",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.wAH6SGI0LVaAoPnj"
     },
     {
-      "text": "Defensive fortifications",
       "range": [
         8,
         8
       ],
       "_id": "cMRFgsYuwq5HdGxU",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Defensive fortifications",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.cMRFgsYuwq5HdGxU"
     },
     {
-      "text": "Posting guards or patrols",
       "range": [
         9,
         9
       ],
       "_id": "n3WR2rGzpGScc0vQ",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Posting guards or patrols",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.n3WR2rGzpGScc0vQ"
     },
     {
-      "text": "Mystic wards or rituals",
       "range": [
         10,
         10
       ],
       "_id": "8wvhCwg3Vs6FT2gL",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mystic wards or rituals",
+      "name": "",
       "_key": "!tables.results!PoWbQ8Uk0Atcv9Vu.8wvhCwg3Vs6FT2gL"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.PoWbQ8Uk0Atcv9Vu"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159476,
     "modifiedTime": 1702718260936,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.PoWbQ8Uk0Atcv9Vu",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!PoWbQ8Uk0Atcv9Vu"
 }

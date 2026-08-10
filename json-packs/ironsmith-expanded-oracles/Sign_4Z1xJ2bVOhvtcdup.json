@@ -3,153 +3,263 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Tracks",
       "range": [
         1,
         10
       ],
       "_id": "fIjXqI1a8Sz5fESW",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tracks",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.fIjXqI1a8Sz5fESW"
     },
     {
-      "text": "Worn trail",
       "range": [
         11,
         20
       ],
       "_id": "boZMRub815jB31Jd",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Worn trail",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.boZMRub815jB31Jd"
     },
     {
-      "text": "Bed or lay",
       "range": [
         21,
         30
       ],
       "_id": "PdTRNMGJj1qL9nj1",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bed or lay",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.PdTRNMGJj1qL9nj1"
     },
     {
-      "text": "Vegetation based scat",
       "range": [
         31,
         40
       ],
       "_id": "IgzPFrQb5D8x93Im",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vegetation based scat",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.IgzPFrQb5D8x93Im"
     },
     {
-      "text": "Protein based scat",
       "range": [
         41,
         50
       ],
       "_id": "dEHSp3eehNMfu6h0",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Protein based scat",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.dEHSp3eehNMfu6h0"
     },
     {
-      "text": "Broken vegetation",
       "range": [
         51,
         60
       ],
       "_id": "VM3RZcAzrGzlaWSg",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Broken vegetation",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.VM3RZcAzrGzlaWSg"
     },
     {
-      "text": "Kill site",
       "range": [
         61,
         70
       ],
       "_id": "gcdckAR3Dzg20hsk",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kill site",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.gcdckAR3Dzg20hsk"
     },
     {
-      "text": "Cough pellets",
       "range": [
         71,
         80
       ],
       "_id": "6JKcZI03wfNkIkzX",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cough pellets",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.6JKcZI03wfNkIkzX"
     },
     {
-      "text": "Feathers, scales, or fur",
       "range": [
         81,
         90
       ],
       "_id": "WBH8IKLZsosNYfDn",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Feathers, scales, or fur",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.WBH8IKLZsosNYfDn"
     },
     {
-      "text": "Destroyed nest",
       "range": [
         91,
         100
       ],
       "_id": "hUwBw0Ehz9XvNKzK",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Destroyed nest",
+      "name": "",
       "_key": "!tables.results!4Z1xJ2bVOhvtcdup.hUwBw0Ehz9XvNKzK"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.4Z1xJ2bVOhvtcdup"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159520,
     "modifiedTime": 1702853671875,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.4Z1xJ2bVOhvtcdup",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!4Z1xJ2bVOhvtcdup"
 }

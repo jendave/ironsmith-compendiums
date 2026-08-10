@@ -14,12 +14,13 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "12.331",
+    "coreVersion": "13.351",
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.24.7",
     "createdTime": 1731306330475,
     "modifiedTime": 1731306336385,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg"
+    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "exportSource": null
   },
   "_id": "rbVwWbXTJdJNj9q9",
   "sort": 300000,

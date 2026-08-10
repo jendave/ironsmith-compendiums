@@ -1,5 +1,5 @@
 {
-  "name": "Place",
+  "name": "Place Oracles",
   "sorting": "a",
   "folder": null,
   "type": "RollTable",
@@ -10,10 +10,14 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.4",
-    "coreVersion": "11.309",
+    "coreVersion": "13.351",
     "createdTime": 1695792722634,
-    "modifiedTime": 1695962345676,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "modifiedTime": 1786334381921,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
+  "description": "",
   "_key": "!folders!XP9oOi86RAUmPdRl"
 }

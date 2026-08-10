@@ -6,7 +6,7 @@
   "description": "<p>Once you know what the monster has done, the next logical piece of information is getting a vague idea of what type of monster you're dealing with. The easiest way to generate a physical description of the monster is to follow the rules presented in Ironsworn: Delve to create a monstrosity. If you don't own those rules, you should! Go support Shawn and Ironsworn by purchasing his excellent supplement! However, if you're playing a different RPG, here is an alternative table (nowhere near as expansive or good as Shawn's) that you can roll percentile dice (2d10) for each category to build a monster.</p>",
   "results": [
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         1,
@@ -14,14 +14,25 @@
       ],
       "drawn": false,
       "_id": "RzDJUAO1mhVInpck",
-      "text": "Odd Coloring, Sounds, Scent, or Bioluminescent",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Odd Coloring, Sounds, Scent, or Bioluminescent",
+      "name": "",
       "_key": "!tables.results!WY9gYnCSYXPXPPmR.RzDJUAO1mhVInpck"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         6,
@@ -29,14 +40,25 @@
       ],
       "drawn": false,
       "_id": "7QaGThSVoMA7FzLM",
-      "text": "Multiple Limbs, Eyes, Tails, or Heads",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Multiple Limbs, Eyes, Tails, or Heads",
+      "name": "",
       "_key": "!tables.results!WY9gYnCSYXPXPPmR.7QaGThSVoMA7FzLM"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         21,
@@ -44,14 +66,25 @@
       ],
       "drawn": false,
       "_id": "AAYwFMBdvgIo3Uhx",
-      "text": "Fangs, Claws, Horns, Tusks, or Spikes",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Fangs, Claws, Horns, Tusks, or Spikes",
+      "name": "",
       "_key": "!tables.results!WY9gYnCSYXPXPPmR.AAYwFMBdvgIo3Uhx"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         51,
@@ -59,14 +92,25 @@
       ],
       "drawn": false,
       "_id": "yLCRw1sdxRB4L9oT",
-      "text": "Armored, Bony, or Segmented",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Armored, Bony, or Segmented",
+      "name": "",
       "_key": "!tables.results!WY9gYnCSYXPXPPmR.yLCRw1sdxRB4L9oT"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         81,
@@ -74,14 +118,25 @@
       ],
       "drawn": false,
       "_id": "4uCt3BRn4g6y3FEI",
-      "text": "Odd Sensory Organs or Excretion Glands/Sacs",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Odd Sensory Organs or Excretion Glands/Sacs",
+      "name": "",
       "_key": "!tables.results!WY9gYnCSYXPXPPmR.4uCt3BRn4g6y3FEI"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         96,
@@ -89,10 +144,21 @@
       ],
       "drawn": false,
       "_id": "KXUuawLwB5WlzEtR",
-      "text": "Wings or Burrowing Snout",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Wings or Burrowing Snout",
+      "name": "",
       "_key": "!tables.results!WY9gYnCSYXPXPPmR.KXUuawLwB5WlzEtR"
     }
   ],
@@ -107,10 +173,13 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1702714749976,
     "modifiedTime": 1702853409889,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
   "formula": "",
   "_key": "!tables!WY9gYnCSYXPXPPmR"

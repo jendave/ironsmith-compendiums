@@ -6,7 +6,7 @@
   "description": "<p>You may use these Themes and Domains in another RPG system to help build a site to explore. Choose a single Theme to pair with a single Domain to create a new site. As the site is explored, you may roll 1d100 to find features of new areas using the Features table on the Theme and Domain cards. If a dangerous situation is presented, you may roll 1d100 using the Dangers table on the Theme and Domain cards to help you define that danger. While the full 1d100 chart for Features is created by combining a Theme card with a Domain card, you will need an additional table to complete the possible Dangers as follows</p>",
   "results": [
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         1,
@@ -14,14 +14,25 @@
       ],
       "drawn": false,
       "_id": "pOxDmpg2lSURczYJ",
-      "text": "Look up the corresponding Danger on the Theme card.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Look up the corresponding Danger on the Theme card.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.pOxDmpg2lSURczYJ"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         31,
@@ -29,14 +40,25 @@
       ],
       "drawn": false,
       "_id": "UYwJcQsP4FJTzvnU",
-      "text": "Look up the corresponding Danger on the Domain card.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Look up the corresponding Danger on the Domain card.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.UYwJcQsP4FJTzvnU"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         46,
@@ -44,14 +66,25 @@
       ],
       "drawn": false,
       "_id": "GJNBMzH23ZSGxMdz",
-      "text": "You are ambushed.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You are ambushed.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.GJNBMzH23ZSGxMdz"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         58,
@@ -59,14 +92,25 @@
       ],
       "drawn": false,
       "_id": "QxDfnHhxNGvPuaHd",
-      "text": "You trigger a deadly trap.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You trigger a deadly trap.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.QxDfnHhxNGvPuaHd"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         69,
@@ -74,14 +118,25 @@
       ],
       "drawn": false,
       "_id": "NWYJtgemFLqqql6p",
-      "text": "The environment itself poses a hazard.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The environment itself poses a hazard.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.NWYJtgemFLqqql6p"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         77,
@@ -89,14 +144,25 @@
       ],
       "drawn": false,
       "_id": "1JE8HS9CvkirOWtY",
-      "text": "Dark magic assaults you.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dark magic assaults you.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.1JE8HS9CvkirOWtY"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         80,
@@ -104,14 +170,25 @@
       ],
       "drawn": false,
       "_id": "s9P3CqV3z3mlfe3n",
-      "text": "You disturb an aggressive animal, beast, pack, or swarm.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You disturb an aggressive animal, beast, pack, or swarm.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.s9P3CqV3z3mlfe3n"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         83,
@@ -119,14 +196,25 @@
       ],
       "drawn": false,
       "_id": "SmFpUzYIcW7ikfPx",
-      "text": "You need the right equipment to move forward.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You need the right equipment to move forward.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.SmFpUzYIcW7ikfPx"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         86,
@@ -134,14 +222,25 @@
       ],
       "drawn": false,
       "_id": "bMukBw055oZAmOug",
-      "text": "Pitch darkness, a blocked passage, or a broken bridge impedes your progress.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Pitch darkness, a blocked passage, or a broken bridge impedes your progress.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.bMukBw055oZAmOug"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         89,
@@ -149,14 +248,25 @@
       ],
       "drawn": false,
       "_id": "cSYLETXZEsatw2RB",
-      "text": "Your expectations turn out to be wrong and make matters worse.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Your expectations turn out to be wrong and make matters worse.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.cSYLETXZEsatw2RB"
     },
     {
-      "type": 0,
+      "type": "text",
       "weight": 1,
       "range": [
         92,
@@ -164,10 +274,21 @@
       ],
       "drawn": false,
       "_id": "3ud5yefBZGJro8oe",
-      "text": "Ethereal horrors stalk you.",
-      "documentId": null,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ethereal horrors stalk you.",
+      "name": "",
       "_key": "!tables.results!573pKijUJwXRG7zC.3ud5yefBZGJro8oe"
     },
     {
@@ -236,10 +357,13 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1702767538825,
     "modifiedTime": 1702854462169,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
   "formula": "",
   "_key": "!tables!573pKijUJwXRG7zC"

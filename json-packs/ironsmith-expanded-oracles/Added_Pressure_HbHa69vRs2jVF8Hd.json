@@ -3,93 +3,159 @@
   "formula": "1d6",
   "results": [
     {
-      "text": "Feral screams of the broken sound all around.",
       "range": [
         1,
         1
       ],
       "_id": "qPxQteIqGK7RYGXR",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Feral screams of the broken sound all around.",
+      "name": "",
       "_key": "!tables.results!HbHa69vRs2jVF8Hd.qPxQteIqGK7RYGXR"
     },
     {
-      "text": "You just found a corpse.  Time is running out for the hostages.",
       "range": [
         2,
         2
       ],
       "_id": "Pj6LNDeTC4exfSpe",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You just found a corpse.  Time is running out for the hostages.",
+      "name": "",
       "_key": "!tables.results!HbHa69vRs2jVF8Hd.Pj6LNDeTC4exfSpe"
     },
     {
-      "text": "An unnatural storm rages and intensifies.",
       "range": [
         3,
         3
       ],
       "_id": "Awpwbyq9MIur8W3E",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An unnatural storm rages and intensifies.",
+      "name": "",
       "_key": "!tables.results!HbHa69vRs2jVF8Hd.Awpwbyq9MIur8W3E"
     },
     {
-      "text": "An ally who you were sworn to protect has just disappeared.",
       "range": [
         4,
         4
       ],
       "_id": "94MeEu7vK2iVdCF7",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An ally who you were sworn to protect has just disappeared.",
+      "name": "",
       "_key": "!tables.results!HbHa69vRs2jVF8Hd.94MeEu7vK2iVdCF7"
     },
     {
-      "text": "Your banner leader has fallen, plunging the clan into turmoil and in-fighting.",
       "range": [
         5,
         5
       ],
       "_id": "4IQQwdc2B4GrK9du",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Your banner leader has fallen, plunging the clan into turmoil and in-fighting.",
+      "name": "",
       "_key": "!tables.results!HbHa69vRs2jVF8Hd.4IQQwdc2B4GrK9du"
     },
     {
-      "text": "Arcane chanting is carried to you by the wind, and the pungent smell of hot iron fills the air.",
       "range": [
         6,
         6
       ],
       "_id": "6uG0VAb1ph1005B2",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Arcane chanting is carried to you by the wind, and the pungent smell of hot iron fills the air.",
+      "name": "",
       "_key": "!tables.results!HbHa69vRs2jVF8Hd.6uG0VAb1ph1005B2"
     }
   ],
@@ -105,17 +171,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.HbHa69vRs2jVF8Hd"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159452,
     "modifiedTime": 1702852490420,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.HbHa69vRs2jVF8Hd",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!HbHa69vRs2jVF8Hd"
 }

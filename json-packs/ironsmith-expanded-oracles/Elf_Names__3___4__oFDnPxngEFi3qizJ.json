@@ -1,0 +1,1330 @@
+{
+  "name": "Elf Names (3 - 4)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        2
+      ],
+      "_id": "DCZIhrDOWmNlrL0y",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uktosi",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.DCZIhrDOWmNlrL0y"
+    },
+    {
+      "range": [
+        3,
+        4
+      ],
+      "_id": "2OQQxqxVIJpKSa6o",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kendeku",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.2OQQxqxVIJpKSa6o"
+    },
+    {
+      "range": [
+        5,
+        6
+      ],
+      "_id": "XwIuG3MqfVfkZ2nQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ukamuta",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.XwIuG3MqfVfkZ2nQ"
+    },
+    {
+      "range": [
+        7,
+        8
+      ],
+      "_id": "jQ4wDhByn5Q56tAF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Jemshalanu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.jQ4wDhByn5Q56tAF"
+    },
+    {
+      "range": [
+        9,
+        10
+      ],
+      "_id": "YPaggHAJtgpy4XFn",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Videla",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.YPaggHAJtgpy4XFn"
+    },
+    {
+      "range": [
+        11,
+        12
+      ],
+      "_id": "jorFgSZ8SmeAOCQ3",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ditera",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.jorFgSZ8SmeAOCQ3"
+    },
+    {
+      "range": [
+        13,
+        14
+      ],
+      "_id": "eNgHYpuTwW7hnAe9",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Keralanu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.eNgHYpuTwW7hnAe9"
+    },
+    {
+      "range": [
+        15,
+        16
+      ],
+      "_id": "AJSYl4w9QA6ILj1R",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Jemshes",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.AJSYl4w9QA6ILj1R"
+    },
+    {
+      "range": [
+        17,
+        18
+      ],
+      "_id": "jaGQTsDQmPD5lkLS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ilsashk",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.jaGQTsDQmPD5lkLS"
+    },
+    {
+      "range": [
+        19,
+        20
+      ],
+      "_id": "shQF3XnqUe1DNScy",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kenduri",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.shQF3XnqUe1DNScy"
+    },
+    {
+      "range": [
+        21,
+        22
+      ],
+      "_id": "iNThP1UTmFWlfEJW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uktunna",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.iNThP1UTmFWlfEJW"
+    },
+    {
+      "range": [
+        23,
+        24
+      ],
+      "_id": "qdszyVZZGw11kYnz",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Gamarna",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.qdszyVZZGw11kYnz"
+    },
+    {
+      "range": [
+        25,
+        26
+      ],
+      "_id": "kMQveyhl9PvhYcQB",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Seleuri",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.kMQveyhl9PvhYcQB"
+    },
+    {
+      "range": [
+        27,
+        28
+      ],
+      "_id": "5oe514WEEfksrs1g",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uktakay",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.5oe514WEEfksrs1g"
+    },
+    {
+      "range": [
+        29,
+        30
+      ],
+      "_id": "dRU96kI0XL7uSjAq",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kinzani",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.dRU96kI0XL7uSjAq"
+    },
+    {
+      "range": [
+        31,
+        32
+      ],
+      "_id": "8DQaedMHVKQps9r1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Zursar",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.8DQaedMHVKQps9r1"
+    },
+    {
+      "range": [
+        33,
+        34
+      ],
+      "_id": "jTplLmR5vLG23nH9",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Erannu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.jTplLmR5vLG23nH9"
+    },
+    {
+      "range": [
+        35,
+        36
+      ],
+      "_id": "B3fyRmUWYus44t6x",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uralu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.B3fyRmUWYus44t6x"
+    },
+    {
+      "range": [
+        37,
+        38
+      ],
+      "_id": "QzQqvsc361uX6gHJ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uketu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.QzQqvsc361uX6gHJ"
+    },
+    {
+      "range": [
+        39,
+        40
+      ],
+      "_id": "9o6UZbxU3KGVxzTl",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tishula",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.9o6UZbxU3KGVxzTl"
+    },
+    {
+      "range": [
+        41,
+        42
+      ],
+      "_id": "AoPeeeLj8qQKv7Dd",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Eria",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.AoPeeeLj8qQKv7Dd"
+    },
+    {
+      "range": [
+        43,
+        44
+      ],
+      "_id": "LKlFsMH0FIw7lSWP",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Otita",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.LKlFsMH0FIw7lSWP"
+    },
+    {
+      "range": [
+        45,
+        46
+      ],
+      "_id": "nKH2XmXKk31Ux58Y",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Naidana",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.nKH2XmXKk31Ux58Y"
+    },
+    {
+      "range": [
+        47,
+        48
+      ],
+      "_id": "eX2b1uRKZL22bIIh",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ibralu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.eX2b1uRKZL22bIIh"
+    },
+    {
+      "range": [
+        49,
+        50
+      ],
+      "_id": "UMbYyPVVbFf0UUhQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Nebata",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.UMbYyPVVbFf0UUhQ"
+    },
+    {
+      "range": [
+        51,
+        52
+      ],
+      "_id": "q4tiQVUktOZzGkP1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uralapni",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.q4tiQVUktOZzGkP1"
+    },
+    {
+      "range": [
+        53,
+        54
+      ],
+      "_id": "vInNBikEtD0SUGzA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ahmata",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.vInNBikEtD0SUGzA"
+    },
+    {
+      "range": [
+        55,
+        56
+      ],
+      "_id": "W8CktJhgY7qD853k",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cybanna",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.W8CktJhgY7qD853k"
+    },
+    {
+      "range": [
+        57,
+        58
+      ],
+      "_id": "mamZfhoDU0fM8nuw",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Inula",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.mamZfhoDU0fM8nuw"
+    },
+    {
+      "range": [
+        59,
+        60
+      ],
+      "_id": "tXikBRaSaHgRHA0e",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Erunu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.tXikBRaSaHgRHA0e"
+    },
+    {
+      "range": [
+        61,
+        62
+      ],
+      "_id": "jdNPT0GOmBr6xRDB",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ahmanna",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.jdNPT0GOmBr6xRDB"
+    },
+    {
+      "range": [
+        63,
+        64
+      ],
+      "_id": "tKCyp2epRGaAQzuS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ukalanu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.tKCyp2epRGaAQzuS"
+    },
+    {
+      "range": [
+        65,
+        66
+      ],
+      "_id": "qIlqYlj9tZLFj8TO",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sumucia",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.qIlqYlj9tZLFj8TO"
+    },
+    {
+      "range": [
+        67,
+        68
+      ],
+      "_id": "qGjuYdeRj4GJ2xIM",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Etalu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.qGjuYdeRj4GJ2xIM"
+    },
+    {
+      "range": [
+        69,
+        70
+      ],
+      "_id": "aENf9DwSW8NMfVlH",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Uralissa",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.aENf9DwSW8NMfVlH"
+    },
+    {
+      "range": [
+        71,
+        72
+      ],
+      "_id": "d7838GoFS27soYP8",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kereshki",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.d7838GoFS27soYP8"
+    },
+    {
+      "range": [
+        73,
+        74
+      ],
+      "_id": "W4ToIJhS21xuZjqd",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ibrosu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.W4ToIJhS21xuZjqd"
+    },
+    {
+      "range": [
+        75,
+        76
+      ],
+      "_id": "f2ASnsc0a8mDxFPL",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kendanna",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.f2ASnsc0a8mDxFPL"
+    },
+    {
+      "range": [
+        77,
+        78
+      ],
+      "_id": "z7vclZQtP2vgj524",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mitani",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.z7vclZQtP2vgj524"
+    },
+    {
+      "range": [
+        79,
+        80
+      ],
+      "_id": "LD2DXQ4Fdel6d6BI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Visela",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.LD2DXQ4Fdel6d6BI"
+    },
+    {
+      "range": [
+        81,
+        82
+      ],
+      "_id": "G8Qcmg5Fr4ioovso",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Diteku",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.G8Qcmg5Fr4ioovso"
+    },
+    {
+      "range": [
+        83,
+        84
+      ],
+      "_id": "5ZvyrnPH5Ay8xb70",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Viduta",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.5ZvyrnPH5Ay8xb70"
+    },
+    {
+      "range": [
+        85,
+        86
+      ],
+      "_id": "jgdTpOAPtWTpJuKn",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sutihu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.jgdTpOAPtWTpJuKn"
+    },
+    {
+      "range": [
+        87,
+        88
+      ],
+      "_id": "8kyGuCRm1ob2ObE1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ahmani",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.8kyGuCRm1ob2ObE1"
+    },
+    {
+      "range": [
+        89,
+        90
+      ],
+      "_id": "XRof6uSkYljO7u46",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Arsano",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.XRof6uSkYljO7u46"
+    },
+    {
+      "range": [
+        91,
+        92
+      ],
+      "_id": "v6tjT0IJ4Zeuvc62",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Farunu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.v6tjT0IJ4Zeuvc62"
+    },
+    {
+      "range": [
+        93,
+        94
+      ],
+      "_id": "ElKEERu6VL0W6EvW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Belesapni",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.ElKEERu6VL0W6EvW"
+    },
+    {
+      "range": [
+        95,
+        96
+      ],
+      "_id": "mG987jfFIVtAmTyf",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Ninsahem",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.mG987jfFIVtAmTyf"
+    },
+    {
+      "range": [
+        97,
+        98
+      ],
+      "_id": "HY2MW53vRkB1eqkW",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Arseshki",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.HY2MW53vRkB1eqkW"
+    },
+    {
+      "range": [
+        99,
+        100
+      ],
+      "_id": "fdx4u0ppdivlNeBq",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vidosu",
+      "name": "",
+      "_key": "!tables.results!oFDnPxngEFi3qizJ.fdx4u0ppdivlNeBq"
+    }
+  ],
+  "folder": "6LDjydDetvGiejih",
+  "sort": 200000,
+  "_id": "oFDnPxngEFi3qizJ",
+  "img": "icons/dice/d10black.svg",
+  "description": "<p>Use this oracle to generate a name for an elf character.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791161493,
+    "modifiedTime": 1786335032723,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!oFDnPxngEFi3qizJ"
+}

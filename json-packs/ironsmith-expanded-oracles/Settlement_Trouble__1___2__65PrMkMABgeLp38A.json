@@ -1,0 +1,1254 @@
+{
+  "name": "Settlement Trouble (1 - 2)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        2
+      ],
+      "_id": "ZaJNEylw5MrtYEUx",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Outsiders rejected",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.ZaJNEylw5MrtYEUx"
+    },
+    {
+      "range": [
+        3,
+        4
+      ],
+      "_id": "gjFkHWNYgCyQOQ2N",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dangerous discovery",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.gjFkHWNYgCyQOQ2N"
+    },
+    {
+      "range": [
+        5,
+        6
+      ],
+      "_id": "8FX5cCNF90ZvGDPr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dreadful omens",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.8FX5cCNF90ZvGDPr"
+    },
+    {
+      "range": [
+        7,
+        8
+      ],
+      "_id": "ry6SftMIBJGfUWL1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Natural disaster",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.ry6SftMIBJGfUWL1"
+    },
+    {
+      "range": [
+        9,
+        10
+      ],
+      "_id": "Cq923Zu64kilLlkP",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Old wounds reopened",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.Cq923Zu64kilLlkP"
+    },
+    {
+      "range": [
+        11,
+        12
+      ],
+      "_id": "cOFdw6DA4gjbn2hg",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Important object is lost",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.cOFdw6DA4gjbn2hg"
+    },
+    {
+      "range": [
+        13,
+        14
+      ],
+      "_id": "jszCLkszzl14jxmD",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Someone is captured",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.jszCLkszzl14jxmD"
+    },
+    {
+      "range": [
+        15,
+        16
+      ],
+      "_id": "QjTKDiwAn0vw7tzF",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mysterious phenomenon",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.QjTKDiwAn0vw7tzF"
+    },
+    {
+      "range": [
+        17,
+        18
+      ],
+      "_id": "i9xROuVYWdhl8Uj7",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Revolt against a leader",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.i9xROuVYWdhl8Uj7"
+    },
+    {
+      "range": [
+        19,
+        20
+      ],
+      "_id": "U97VRNbneBbXvKVA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Vengeful outcast",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.U97VRNbneBbXvKVA"
+    },
+    {
+      "range": [
+        21,
+        22
+      ],
+      "_id": "0pq3jTX8VBobXw0R",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rival settlement",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.0pq3jTX8VBobXw0R"
+    },
+    {
+      "range": [
+        23,
+        24
+      ],
+      "_id": "2ExxINLC7IyueJak",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Nature strikes back",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.2ExxINLC7IyueJak"
+    },
+    {
+      "range": [
+        25,
+        26
+      ],
+      "_id": "w1J7GE7BP3otdvYe",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Someone is missing",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.w1J7GE7BP3otdvYe"
+    },
+    {
+      "range": [
+        27,
+        28
+      ],
+      "_id": "XfXNQRkfTmE1wI9w",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Production halts",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.XfXNQRkfTmE1wI9w"
+    },
+    {
+      "range": [
+        29,
+        30
+      ],
+      "_id": "8ryRx5GYY2CuuTLH",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Mysterious murders",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.8ryRx5GYY2CuuTLH"
+    },
+    {
+      "range": [
+        31,
+        32
+      ],
+      "_id": "PQuJVCHcXwsm25JG",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Debt comes due",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.PQuJVCHcXwsm25JG"
+    },
+    {
+      "range": [
+        33,
+        34
+      ],
+      "_id": "zXL9tXqc4wxI14jS",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Unjust leadership",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.zXL9tXqc4wxI14jS"
+    },
+    {
+      "range": [
+        35,
+        36
+      ],
+      "_id": "vUBjiVEnvfcAMzTB",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Disastrous accident",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.vUBjiVEnvfcAMzTB"
+    },
+    {
+      "range": [
+        37,
+        38
+      ],
+      "_id": "dfTw6xRvXbOIqQBw",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "In league with the enemy",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.dfTw6xRvXbOIqQBw"
+    },
+    {
+      "range": [
+        39,
+        40
+      ],
+      "_id": "Q5WdEYTtW28QyMO1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Raiders prey on the weak",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.Q5WdEYTtW28QyMO1"
+    },
+    {
+      "range": [
+        41,
+        42
+      ],
+      "_id": "yNmDscyZrCaFankj",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cursed past",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.yNmDscyZrCaFankj"
+    },
+    {
+      "range": [
+        43,
+        44
+      ],
+      "_id": "PBz5rZLmgJQPPX5g",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "An innocent is accused",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.PBz5rZLmgJQPPX5g"
+    },
+    {
+      "range": [
+        45,
+        46
+      ],
+      "_id": "R5cBHIQhKkCaVzGG",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Corrupted by dark magic",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.R5cBHIQhKkCaVzGG"
+    },
+    {
+      "range": [
+        47,
+        48
+      ],
+      "_id": "KB4jbXyRlyqU7tyl",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Isolated by brutal weather",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.KB4jbXyRlyqU7tyl"
+    },
+    {
+      "range": [
+        49,
+        50
+      ],
+      "_id": "uOxMDG4rZboRO2kN",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Provisions are scarce",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.uOxMDG4rZboRO2kN"
+    },
+    {
+      "range": [
+        51,
+        52
+      ],
+      "_id": "8F9BZtCYohRjanbu",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sickness run amok",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.8F9BZtCYohRjanbu"
+    },
+    {
+      "range": [
+        53,
+        54
+      ],
+      "_id": "hnPCGm5jVFlCo6KI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Allies become enemies",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.hnPCGm5jVFlCo6KI"
+    },
+    {
+      "range": [
+        55,
+        56
+      ],
+      "_id": "QOps74RtWEB9BBMy",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Attack is imminent",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.QOps74RtWEB9BBMy"
+    },
+    {
+      "range": [
+        57,
+        58
+      ],
+      "_id": "n4Ctd6SnrqmFscEU",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Lost caravan",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.n4Ctd6SnrqmFscEU"
+    },
+    {
+      "range": [
+        59,
+        60
+      ],
+      "_id": "kO2FnqruNC1Cx08s",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dark secret revealed",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.kO2FnqruNC1Cx08s"
+    },
+    {
+      "range": [
+        61,
+        62
+      ],
+      "_id": "HYInPahqn68RlCV4",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Urgent expedition",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.HYInPahqn68RlCV4"
+    },
+    {
+      "range": [
+        63,
+        64
+      ],
+      "_id": "rriE1xJu8pmNkK8q",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A leader falls",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.rriE1xJu8pmNkK8q"
+    },
+    {
+      "range": [
+        65,
+        66
+      ],
+      "_id": "kwB1UbuJIYIjrFV4",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Families in conflict",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.kwB1UbuJIYIjrFV4"
+    },
+    {
+      "range": [
+        67,
+        68
+      ],
+      "_id": "xyMj1e5pZhsTy6ZM",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Incompetent leadership",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.xyMj1e5pZhsTy6ZM"
+    },
+    {
+      "range": [
+        69,
+        70
+      ],
+      "_id": "eoy22XuOmRn3FFcA",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Reckless warmongering",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.eoy22XuOmRn3FFcA"
+    },
+    {
+      "range": [
+        71,
+        72
+      ],
+      "_id": "IZKA9oaJ7GLPXPtZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Beast on the hunt",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.IZKA9oaJ7GLPXPtZ"
+    },
+    {
+      "range": [
+        73,
+        74
+      ],
+      "_id": "dGbYRFjHoWLuHLrt",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Betrayed from within",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.dGbYRFjHoWLuHLrt"
+    },
+    {
+      "range": [
+        75,
+        76
+      ],
+      "_id": "UUbPkNikyJgY4io1",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Broken truce",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.UUbPkNikyJgY4io1"
+    },
+    {
+      "range": [
+        77,
+        78
+      ],
+      "_id": "6x2a1uL7fBXRcstI",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Wrathful haunt",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.6x2a1uL7fBXRcstI"
+    },
+    {
+      "range": [
+        79,
+        80
+      ],
+      "_id": "ujwPGsgREjIHchqZ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Conflict with firstborn",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.ujwPGsgREjIHchqZ"
+    },
+    {
+      "range": [
+        81,
+        82
+      ],
+      "_id": "jTcCuK60Co9Tjyxj",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Trade route blocked",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.jTcCuK60Co9Tjyxj"
+    },
+    {
+      "range": [
+        83,
+        84
+      ],
+      "_id": "tDdbuhNScak6DWuK",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "In the crossfire",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.tDdbuhNScak6DWuK"
+    },
+    {
+      "range": [
+        85,
+        86
+      ],
+      "_id": "1kLIMZbSQl8jdwOV",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Stranger causes discord",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.1kLIMZbSQl8jdwOV"
+    },
+    {
+      "range": [
+        87,
+        88
+      ],
+      "_id": "UnBnCy8DGi905IaQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Important event threatened",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.UnBnCy8DGi905IaQ"
+    },
+    {
+      "range": [
+        89,
+        90
+      ],
+      "_id": "OaIXGQm5kGffwAfq",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Dangerous tradition",
+      "name": "",
+      "_key": "!tables.results!65PrMkMABgeLp38A.OaIXGQm5kGffwAfq"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "0BkpkRCgWBLSq8vr",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (1 - 2)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.65PrMkMABgeLp38A",
+      "_key": "!tables.results!65PrMkMABgeLp38A.0BkpkRCgWBLSq8vr"
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "_id": "MaARMoTe7DswTfS1",
+      "type": "document",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "<p>Roll twice</p>",
+      "name": "Trouble (1 - 2)",
+      "documentUuid": "Compendium.ironsmith-expanded-oracles.ironsmithexpandedoracles.RollTable.65PrMkMABgeLp38A",
+      "_key": "!tables.results!65PrMkMABgeLp38A.MaARMoTe7DswTfS1"
+    }
+  ],
+  "folder": "6B9UAC7H5jYXUrLc",
+  "sort": 100000,
+  "_id": "65PrMkMABgeLp38A",
+  "img": "icons/dice/d10black.svg",
+  "description": "<p>Use this table to generate a narrative hook for a problem faced by a community. This oracle can help inspire a vow for your character or serve as a prompt for a trouble you encounter when you interact with a settlement.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791160035,
+    "modifiedTime": 1786334888030,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!65PrMkMABgeLp38A"
+}

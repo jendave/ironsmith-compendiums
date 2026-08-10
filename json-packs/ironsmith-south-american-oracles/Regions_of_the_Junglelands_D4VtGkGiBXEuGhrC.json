@@ -3,153 +3,263 @@
   "formula": "1d100",
   "results": [
     {
-      "text": "Rumi Uma Wat'a <i>Stone Head Isles</i> (Barrier Islands)",
       "range": [
         1,
         12
       ],
       "_id": "4ONjdkNqq9I4fxCY",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Rumi Uma Wat'a <i>Stone Head Isles</i> (Barrier Islands)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.4ONjdkNqq9I4fxCY"
     },
     {
-      "text": "Kiru Chhukruna <i>The Toothed Beak</i> (Ragged Coast)",
       "range": [
         13,
         24
       ],
       "_id": "Zhogq83k3wBGi6R0",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kiru Chhukruna <i>The Toothed Beak</i> (Ragged Coast)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.Zhogq83k3wBGi6R0"
     },
     {
-      "text": "Unu Sach’ara <i>The Drowning Wood</i> (Deep Wilds)",
       "range": [
         25,
         34
       ],
       "_id": "5Cv38Wr9c1YJHoz8",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Unu Sach’ara <i>The Drowning Wood</i> (Deep Wilds)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.5Cv38Wr9c1YJHoz8"
     },
     {
-      "text": "Thuniy Nan <i>The Shattered Road</i> (Flooded Lands)",
       "range": [
         35,
         46
       ],
       "_id": "yjY7JTtj1iK5XUuA",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Thuniy Nan <i>The Shattered Road</i> (Flooded Lands)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.yjY7JTtj1iK5XUuA"
     },
     {
-      "text": "Chinka Wayta Pata <i>The Lost Garden</i> (Havens)",
       "range": [
         47,
         60
       ],
       "_id": "gmwmlWKLeDSsRmqy",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Chinka Wayta Pata <i>The Lost Garden</i> (Havens)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.gmwmlWKLeDSsRmqy"
     },
     {
-      "text": "Q'umir Amaru Pikchu <i>The Green Snake Hills</i> (Hinterlands)",
       "range": [
         61,
         72
       ],
       "_id": "q660yKNOTsMTkYsP",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Q'umir Amaru Pikchu <i>The Green Snake Hills</i> (Hinterlands)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.q660yKNOTsMTkYsP"
     },
     {
-      "text": "Qincha Phaqcha <i>Wall of Waterfalls</i> (Tempest Hills)",
       "range": [
         73,
         84
       ],
       "_id": "T4F3NsbkqHTR6WbJ",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Qincha Phaqcha <i>Wall of Waterfalls</i> (Tempest Hills)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.T4F3NsbkqHTR6WbJ"
     },
     {
-      "text": "Yana Hirka <i>The Obsidian Mountains</i> (Veiled Mountains)",
       "range": [
         85,
         94
       ],
       "_id": "ZmVONqD8NEFWwg7j",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Yana Hirka <i>The Obsidian Mountains</i> (Veiled Mountains)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.ZmVONqD8NEFWwg7j"
     },
     {
-      "text": "P'uruna T'urr <i>Red Sea</i> (The Sinking Plains of Mud)",
       "range": [
         95,
         99
       ],
       "_id": "KGKVoQJrCDEAbOPI",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "P'uruna T'urr <i>Red Sea</i> (The Sinking Plains of Mud)",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.KGKVoQJrCDEAbOPI"
     },
     {
-      "text": "Elsewhere",
       "range": [
         100,
         100
       ],
       "_id": "HPOZhBgFQNDJ6wem",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Elsewhere",
+      "name": "",
       "_key": "!tables.results!D4VtGkGiBXEuGhrC.HPOZhBgFQNDJ6wem"
     }
   ],
@@ -164,10 +274,13 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.13",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1709422565630,
     "modifiedTime": 1709422706669,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_id": "D4VtGkGiBXEuGhrC",
   "sort": 0,

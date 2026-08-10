@@ -3,153 +3,263 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "A prominent citizen",
       "range": [
         1,
         1
       ],
       "_id": "vU7uyfHKTbEAmC20",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A prominent citizen",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.vU7uyfHKTbEAmC20"
     },
     {
-      "text": "The overseer",
       "range": [
         2,
         2
       ],
       "_id": "4VFiGcsdliBS1L3t",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The overseer",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.4VFiGcsdliBS1L3t"
     },
     {
-      "text": "A social outcast",
       "range": [
         3,
         3
       ],
       "_id": "g4oSQ60TPt3PyGGf",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A social outcast",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.g4oSQ60TPt3PyGGf"
     },
     {
-      "text": "A forsaker of vows",
       "range": [
         4,
         4
       ],
       "_id": "sMPPXr3MgA2ccwGO",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A forsaker of vows",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.sMPPXr3MgA2ccwGO"
     },
     {
-      "text": "A retired warrior",
       "range": [
         5,
         5
       ],
       "_id": "3Kyipkpf5WYx2d9F",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A retired warrior",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.3Kyipkpf5WYx2d9F"
     },
     {
-      "text": "A vocal zealot",
       "range": [
         6,
         6
       ],
       "_id": "yRhm0rHDl4qWYt6J",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A vocal zealot",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.yRhm0rHDl4qWYt6J"
     },
     {
-      "text": "A quiet hunter",
       "range": [
         7,
         7
       ],
       "_id": "yqhOBWTyJEuv71Dm",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A quiet hunter",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.yqhOBWTyJEuv71Dm"
     },
     {
-      "text": "A hidden group of raiders",
       "range": [
         8,
         8
       ],
       "_id": "VtwfLPJCy02rUE6g",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A hidden group of raiders",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.VtwfLPJCy02rUE6g"
     },
     {
-      "text": "A tradesman",
       "range": [
         9,
         9
       ],
       "_id": "WkOl0F3Tb6WJpYQ4",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A tradesman",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.WkOl0F3Tb6WJpYQ4"
     },
     {
-      "text": "Another ironsworn",
       "range": [
         10,
         10
       ],
       "_id": "7yGXLC6gzsygNNE5",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Another ironsworn",
+      "name": "",
       "_key": "!tables.results!SX6MdGYhmcpgwLcu.7yGXLC6gzsygNNE5"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.SX6MdGYhmcpgwLcu"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159534,
     "modifiedTime": 1702853799523,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.SX6MdGYhmcpgwLcu",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!SX6MdGYhmcpgwLcu"
 }

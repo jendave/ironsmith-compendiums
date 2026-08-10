@@ -1,0 +1,810 @@
+{
+  "name": "Character Role (5 - 6)",
+  "formula": "1d100",
+  "results": [
+    {
+      "range": [
+        1,
+        2
+      ],
+      "_id": "ylhvrThSfZmW5C5j",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cobbler",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.ylhvrThSfZmW5C5j"
+    },
+    {
+      "range": [
+        3,
+        4
+      ],
+      "_id": "dovEJdR4kmSAxOAQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Explorer",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.dovEJdR4kmSAxOAQ"
+    },
+    {
+      "range": [
+        5,
+        6
+      ],
+      "_id": "Y3I7HoX0Alkz4yef",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Paper Maker",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.Y3I7HoX0Alkz4yef"
+    },
+    {
+      "range": [
+        7,
+        9
+      ],
+      "_id": "9jy0YGCFr84e2mI0",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Book Binder",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.9jy0YGCFr84e2mI0"
+    },
+    {
+      "range": [
+        10,
+        12
+      ],
+      "_id": "h8TCs23oIIc4Ge9n",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Thatcher",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.h8TCs23oIIc4Ge9n"
+    },
+    {
+      "range": [
+        13,
+        15
+      ],
+      "_id": "iCwtDG7m1prSpVEi",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tinkerer",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.iCwtDG7m1prSpVEi"
+    },
+    {
+      "range": [
+        16,
+        18
+      ],
+      "_id": "xhMZSazREzQfDxms",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Soldier",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.xhMZSazREzQfDxms"
+    },
+    {
+      "range": [
+        19,
+        21
+      ],
+      "_id": "qZ9XxNiOcUreP8le",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Stable Hand",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.qZ9XxNiOcUreP8le"
+    },
+    {
+      "range": [
+        22,
+        24
+      ],
+      "_id": "Lay9Uz5OFWmNFnFi",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tutor",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.Lay9Uz5OFWmNFnFi"
+    },
+    {
+      "range": [
+        25,
+        27
+      ],
+      "_id": "QxVrhA8yuyFXRvTY",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tax Collector",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.QxVrhA8yuyFXRvTY"
+    },
+    {
+      "range": [
+        28,
+        30
+      ],
+      "_id": "Y8EMQL7LlsUw3Qqf",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Jeweler",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.Y8EMQL7LlsUw3Qqf"
+    },
+    {
+      "range": [
+        31,
+        33
+      ],
+      "_id": "hqjmrQrJ8cJ93IRg",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Weaponsmith",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.hqjmrQrJ8cJ93IRg"
+    },
+    {
+      "range": [
+        34,
+        36
+      ],
+      "_id": "JNPoH7BlZaQsYIJM",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Armorsmith",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.JNPoH7BlZaQsYIJM"
+    },
+    {
+      "range": [
+        37,
+        39
+      ],
+      "_id": "8pt09Lkiy2hzwnQN",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Potter",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.8pt09Lkiy2hzwnQN"
+    },
+    {
+      "range": [
+        40,
+        42
+      ],
+      "_id": "PUJ4vXQenG0Yudl2",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bone Carver",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.PUJ4vXQenG0Yudl2"
+    },
+    {
+      "range": [
+        43,
+        45
+      ],
+      "_id": "l8nE8DCav03RO23l",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Seer",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.l8nE8DCav03RO23l"
+    },
+    {
+      "range": [
+        46,
+        48
+      ],
+      "_id": "CCVWgx7zDjWTmErQ",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Overseer",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.CCVWgx7zDjWTmErQ"
+    },
+    {
+      "range": [
+        49,
+        51
+      ],
+      "_id": "6vxjBInig2BVXZUt",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bodyguard",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.6vxjBInig2BVXZUt"
+    },
+    {
+      "range": [
+        52,
+        54
+      ],
+      "_id": "tOBja6EgjwUUT10E",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Wheel Maker",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.tOBja6EgjwUUT10E"
+    },
+    {
+      "range": [
+        55,
+        58
+      ],
+      "_id": "BVI8ODH2RtsNGLAN",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Watchman",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.BVI8ODH2RtsNGLAN"
+    },
+    {
+      "range": [
+        59,
+        62
+      ],
+      "_id": "Khc5DIRLPtCFpOsN",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Cook",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.Khc5DIRLPtCFpOsN"
+    },
+    {
+      "range": [
+        63,
+        66
+      ],
+      "_id": "YOXuBKDEDqxgJiRM",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Trapper",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.YOXuBKDEDqxgJiRM"
+    },
+    {
+      "range": [
+        67,
+        70
+      ],
+      "_id": "PJ9eOCAdR4m91bxo",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Bannerman",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.PJ9eOCAdR4m91bxo"
+    },
+    {
+      "range": [
+        71,
+        74
+      ],
+      "_id": "5wuVlDLF0SZF1dpD",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tracker",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.5wuVlDLF0SZF1dpD"
+    },
+    {
+      "range": [
+        75,
+        79
+      ],
+      "_id": "32BZUufpTfdAtrqx",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Weaver",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.32BZUufpTfdAtrqx"
+    },
+    {
+      "range": [
+        80,
+        84
+      ],
+      "_id": "OT1cFMOHdoudv9o9",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Urchin",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.OT1cFMOHdoudv9o9"
+    },
+    {
+      "range": [
+        85,
+        89
+      ],
+      "_id": "eFkeukP1S8sZRkoE",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tailor",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.eFkeukP1S8sZRkoE"
+    },
+    {
+      "range": [
+        90,
+        94
+      ],
+      "_id": "tFS5L43i4bfHzyUX",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Miller",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.tFS5L43i4bfHzyUX"
+    },
+    {
+      "range": [
+        95,
+        99
+      ],
+      "_id": "Y0wItSRKNpmwGEeD",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Merchant",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.Y0wItSRKNpmwGEeD"
+    },
+    {
+      "range": [
+        100,
+        100
+      ],
+      "_id": "OCD5yTOROeS73pWr",
+      "type": "text",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Unusual",
+      "name": "",
+      "_key": "!tables.results!KZJjCsHBHbejeiUe.OCD5yTOROeS73pWr"
+    }
+  ],
+  "folder": "RwdM0k88MkirBvKa",
+  "sort": 50000,
+  "_id": "KZJjCsHBHbejeiUe",
+  "img": "icons/dice/d10black.svg",
+  "description": "<p>Use this oracle to define the background for a character, or to generate a random encounter.</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "mrx6ioSDzeIA0D08": 3
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.22.4",
+    "coreVersion": "13.351",
+    "createdTime": 1695791160110,
+    "modifiedTime": 1786335318786,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!KZJjCsHBHbejeiUe"
+}

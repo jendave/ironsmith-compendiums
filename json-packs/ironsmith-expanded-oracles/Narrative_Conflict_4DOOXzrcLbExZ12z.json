@@ -3,93 +3,159 @@
   "formula": "1d6",
   "results": [
     {
-      "text": "vs. Self",
       "range": [
         1,
         1
       ],
       "_id": "ohrT6uGHH3aLYre1",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "vs. Self",
+      "name": "",
       "_key": "!tables.results!4DOOXzrcLbExZ12z.ohrT6uGHH3aLYre1"
     },
     {
-      "text": "vs. Character",
       "range": [
         2,
         2
       ],
       "_id": "p94rc3mxAAJcegVK",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "vs. Character",
+      "name": "",
       "_key": "!tables.results!4DOOXzrcLbExZ12z.p94rc3mxAAJcegVK"
     },
     {
-      "text": "vs. Fate",
       "range": [
         3,
         3
       ],
       "_id": "um5JF79MyOL5Ncsx",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "vs. Fate",
+      "name": "",
       "_key": "!tables.results!4DOOXzrcLbExZ12z.um5JF79MyOL5Ncsx"
     },
     {
-      "text": "vs. Nature",
       "range": [
         4,
         4
       ],
       "_id": "3qC9i8iVI3CfFboE",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "vs. Nature",
+      "name": "",
       "_key": "!tables.results!4DOOXzrcLbExZ12z.3qC9i8iVI3CfFboE"
     },
     {
-      "text": "vs. Society",
       "range": [
         5,
         5
       ],
       "_id": "nmHNrb8gkdguv1Sb",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "vs. Society",
+      "name": "",
       "_key": "!tables.results!4DOOXzrcLbExZ12z.nmHNrb8gkdguv1Sb"
     },
     {
-      "text": "vs. Supernatural",
       "range": [
         6,
         6
       ],
       "_id": "7OtjBeePQgLfgdfz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "vs. Supernatural",
+      "name": "",
       "_key": "!tables.results!4DOOXzrcLbExZ12z.7OtjBeePQgLfgdfz"
     }
   ],
@@ -105,17 +171,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.4DOOXzrcLbExZ12z"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159024,
     "modifiedTime": 1702687545749,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.4DOOXzrcLbExZ12z",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!4DOOXzrcLbExZ12z"
 }

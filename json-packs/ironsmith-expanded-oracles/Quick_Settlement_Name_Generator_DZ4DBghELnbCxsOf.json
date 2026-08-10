@@ -1,5 +1,5 @@
 {
-  "name": "Quick Name",
+  "name": "Quick Settlement Name Generator",
   "sorting": "a",
   "folder": "6B9UAC7H5jYXUrLc",
   "type": "RollTable",
@@ -10,10 +10,14 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.4",
-    "coreVersion": "11.309",
+    "coreVersion": "13.351",
     "createdTime": 1695793706747,
-    "modifiedTime": 1695962282340,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08"
+    "modifiedTime": 1786334996505,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
+  "description": "",
   "_key": "!folders!DZ4DBghELnbCxsOf"
 }

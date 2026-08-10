@@ -83,10 +83,13 @@
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.13",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1708671633170,
     "modifiedTime": 1708678368206,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_id": "GaZQRU4VmnTt1y4u",
   "sort": 200000,

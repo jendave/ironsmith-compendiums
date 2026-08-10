@@ -3,153 +3,263 @@
   "formula": "1d10",
   "results": [
     {
-      "text": "Build walls around the settlement and leave the monster alone",
       "range": [
         1,
         1
       ],
       "_id": "qcYpUgPkEKXSNqk6",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Build walls around the settlement and leave the monster alone",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.qcYpUgPkEKXSNqk6"
     },
     {
-      "text": "Sedate the monster for a time before killing it",
       "range": [
         2,
         2
       ],
       "_id": "yTjuSi6IP5klSe9W",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Sedate the monster for a time before killing it",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.yTjuSi6IP5klSe9W"
     },
     {
-      "text": "Guide the monster to a safer location",
       "range": [
         3,
         3
       ],
       "_id": "Sf5bJ8vXVF1bhqMz",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Guide the monster to a safer location",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.Sf5bJ8vXVF1bhqMz"
     },
     {
-      "text": "Take away the monster's greatest weapon and then leave it alone",
       "range": [
         4,
         4
       ],
       "_id": "KphqK4MTRx33gaUg",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Take away the monster's greatest weapon and then leave it alone",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.KphqK4MTRx33gaUg"
     },
     {
-      "text": "Abandon the settlement to the monster",
       "range": [
         5,
         5
       ],
       "_id": "rEqx3kRzuoERvxF8",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Abandon the settlement to the monster",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.rEqx3kRzuoERvxF8"
     },
     {
-      "text": "Capture the monster alive",
       "range": [
         6,
         6
       ],
       "_id": "LGjWqeD3Ns13Zjwf",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Capture the monster alive",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.LGjWqeD3Ns13Zjwf"
     },
     {
-      "text": "Use the monster",
       "range": [
         7,
         7
       ],
       "_id": "7h1FqnIrYuKOTiw3",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Use the monster",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.7h1FqnIrYuKOTiw3"
     },
     {
-      "text": "Kill the monster but take its offspring",
       "range": [
         8,
         8
       ],
       "_id": "y8DmVmoxBoFihSSJ",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Kill the monster but take its offspring",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.y8DmVmoxBoFihSSJ"
     },
     {
-      "text": "Breed the monster",
       "range": [
         9,
         9
       ],
       "_id": "BeIMCbcKQtldWksL",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Breed the monster",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.BeIMCbcKQtldWksL"
     },
     {
-      "text": "Tame the monster",
       "range": [
         10,
         10
       ],
       "_id": "Yovj5uHFNoMr2itP",
-      "type": 0,
-      "documentId": null,
+      "type": "text",
       "weight": 1,
       "drawn": false,
       "flags": {},
       "img": "icons/dice/d10black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Tame the monster",
+      "name": "",
       "_key": "!tables.results!ydnEI1BXu4voqkTr.Yovj5uHFNoMr2itP"
     }
   ],
@@ -165,17 +275,18 @@
     "mrx6ioSDzeIA0D08": 3
   },
   "flags": {
-    "core": {
-      "sourceId": "RollTable.ydnEI1BXu4voqkTr"
-    }
+    "core": {}
   },
   "_stats": {
     "systemId": "foundry-ironsworn",
     "systemVersion": "1.22.11",
-    "coreVersion": "11.315",
+    "coreVersion": "13.351",
     "createdTime": 1695791159568,
     "modifiedTime": 1702853900783,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH"
+    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "compendiumSource": "RollTable.ydnEI1BXu4voqkTr",
+    "duplicateSource": null,
+    "exportSource": null
   },
   "_key": "!tables!ydnEI1BXu4voqkTr"
 }
