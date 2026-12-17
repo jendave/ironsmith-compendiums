@@ -25,8 +25,7 @@
         "clockMax": 6
       },
       "ownership": {
-        "default": 0,
-        "UxRPXT7DZJSEuDW6": 3
+        "default": 0
       },
       "_stats": {
         "compendiumSource": null,
@@ -36,7 +35,7 @@
         "systemVersion": "1.25.0",
         "createdTime": null,
         "modifiedTime": 1741197200393,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "_key": "!actors.items!VRALqlkbJz6GuqkB.DCchL0z4pPWdXT4L"
@@ -152,7 +151,7 @@
     "systemVersion": "1.25.0",
     "createdTime": 1741195800518,
     "modifiedTime": 1741195800518,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,
@@ -162,8 +161,7 @@
     }
   },
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "_id": "VRALqlkbJz6GuqkB",
   "sort": 0,

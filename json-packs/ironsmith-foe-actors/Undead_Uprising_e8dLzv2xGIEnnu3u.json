@@ -24,8 +24,7 @@
       "folder": null,
       "sort": 0,
       "ownership": {
-        "default": 0,
-        "MmM06BuCrG9h1GLg": 3
+        "default": 0
       },
       "flags": {},
       "_stats": {
@@ -152,7 +151,7 @@
     "systemVersion": "1.25.0",
     "createdTime": 1741237237104,
     "modifiedTime": 1741237239238,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,
@@ -162,8 +161,7 @@
     }
   },
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "_id": "e8dLzv2xGIEnnu3u",
   "sort": 100000,

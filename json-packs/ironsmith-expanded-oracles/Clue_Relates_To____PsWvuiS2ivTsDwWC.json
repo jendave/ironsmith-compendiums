@@ -89,8 +89,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -101,7 +100,7 @@
     "coreVersion": "13.351",
     "createdTime": 1695791159346,
     "modifiedTime": 1702852218319,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "lastModifiedBy": null,
     "compendiumSource": "RollTable.PsWvuiS2ivTsDwWC",
     "duplicateSource": null,
     "exportSource": null

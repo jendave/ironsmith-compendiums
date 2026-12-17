@@ -168,8 +168,7 @@
   "folder": null,
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -178,7 +177,7 @@
     "coreVersion": "13.351",
     "createdTime": 1703451357363,
     "modifiedTime": 1703451590676,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

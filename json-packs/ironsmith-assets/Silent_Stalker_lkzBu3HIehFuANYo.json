@@ -58,7 +58,7 @@
     "coreVersion": "13.351",
     "createdTime": 1708647991439,
     "modifiedTime": 1764373496299,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -66,8 +66,7 @@
   "_id": "lkzBu3HIehFuANYo",
   "sort": 1100000,
   "ownership": {
-    "default": 0,
-    "e1Oag2SXzEND5oPH": 3
+    "default": 0
   },
   "_key": "!items!lkzBu3HIehFuANYo"
 }

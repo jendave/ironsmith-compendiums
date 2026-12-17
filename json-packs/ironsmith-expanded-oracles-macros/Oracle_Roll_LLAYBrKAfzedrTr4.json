@@ -15,7 +15,7 @@
     "coreVersion": "13.351",
     "createdTime": 1694385075580,
     "modifiedTime": 1731306336385,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -23,8 +23,7 @@
   "_id": "LLAYBrKAfzedrTr4",
   "sort": 500000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "_key": "!macros!LLAYBrKAfzedrTr4"
 }

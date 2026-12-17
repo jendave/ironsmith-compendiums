@@ -2617,7 +2617,7 @@
     "coreVersion": "13.351",
     "createdTime": 1709337412282,
     "modifiedTime": 1709422868977,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -2625,8 +2625,7 @@
   "_id": "uoWNDhhwjN4Pjlbg",
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "e1Oag2SXzEND5oPH": 3
+    "default": 0
   },
   "_key": "!tables!uoWNDhhwjN4Pjlbg"
 }

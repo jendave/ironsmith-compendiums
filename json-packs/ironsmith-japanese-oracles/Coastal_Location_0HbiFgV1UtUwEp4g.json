@@ -459,7 +459,7 @@
     "coreVersion": "13.351",
     "createdTime": 1708932851292,
     "modifiedTime": 1709074981876,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -467,8 +467,7 @@
   "_id": "0HbiFgV1UtUwEp4g",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "e1Oag2SXzEND5oPH": 3
+    "default": 0
   },
   "_key": "!tables!0HbiFgV1UtUwEp4g"
 }

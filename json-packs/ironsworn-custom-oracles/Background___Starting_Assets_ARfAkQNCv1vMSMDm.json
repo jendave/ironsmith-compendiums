@@ -875,14 +875,13 @@
     "systemVersion": "1.23.7",
     "createdTime": 1724700868680,
     "modifiedTime": 1777589730277,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "ARfAkQNCv1vMSMDm",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "F1bbAr0GqBQd66Yt": 3
+    "default": 0
   },
   "_key": "!tables!ARfAkQNCv1vMSMDm"
 }

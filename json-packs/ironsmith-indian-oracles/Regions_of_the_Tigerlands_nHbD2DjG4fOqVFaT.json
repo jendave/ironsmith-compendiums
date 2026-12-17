@@ -277,14 +277,13 @@
     "coreVersion": "13.351",
     "createdTime": 1709337194539,
     "modifiedTime": 1709421270243,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
   "ownership": {
-    "default": 0,
-    "e1Oag2SXzEND5oPH": 3
+    "default": 0
   },
   "_id": "nHbD2DjG4fOqVFaT",
   "sort": 0,

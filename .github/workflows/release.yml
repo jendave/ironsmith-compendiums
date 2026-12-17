@@ -82,7 +82,7 @@ jobs:
         run: npm ci
 
       # Assemble the distributable module under dist/: copy the manifest,
-      # esmodules, and assets, and compile the JSON compendium sources in
+      # esmodules, lang, and assets, and compile the JSON compendium sources in
       # json-packs/ into LevelDB packs under dist/packs.
       - name: Build Module
         run: npm run build

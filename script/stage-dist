@@ -1,6 +1,6 @@
 #! /bin/bash
 # Assemble the distributable module under dist/ by copying the static files
-# (manifest, esmodules, assets, licenses) alongside the compiled compendium
+# (manifest, esmodules, translations, assets, licenses) alongside the compiled compendium
 # packs produced by script/build-packs.
 
 set -eu
@@ -10,6 +10,7 @@ mkdir -p dist
 # Required static files and directories.
 cp module.json dist/
 cp -R esmodules dist/
+cp -R lang dist/
 cp -R assets dist/
 
 # Optional files/directories — copy each only if present.

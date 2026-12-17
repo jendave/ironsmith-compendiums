@@ -1,14 +1,13 @@
 {
   "name": "Ask the Oracle - Almost Certain",
   "type": "script",
-  "command": "ot = await CONFIG.IRONSWORN.OracleTable.getByDsId('move.oracle_rollable:classic/fate/ask_the_oracle.almost_certain')\not.draw()",
+  "command": "// Macro by David Hudson under the MIT License.\n\nconst table = await CONFIG.IRONSWORN.OracleTable.getByDsId(\"move.oracle_rollable:classic/fate/ask_the_oracle.almost_certain\");\nawait table?.draw();\n",
   "img": "icons/svg/dice-target.svg",
   "author": "MmM06BuCrG9h1GLg",
   "scope": "global",
   "folder": null,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -19,7 +18,7 @@
     "systemVersion": "1.24.7",
     "createdTime": 1731306336350,
     "modifiedTime": 1731306336385,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "p8ujQMOY6etqRgw0",

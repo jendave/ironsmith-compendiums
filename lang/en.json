@@ -1,0 +1,255 @@
+{
+  "IRONSMITH": {
+    "classic": {
+      "action_and_theme": {
+        "action_label": "Action (Ironsmith)",
+        "theme_label": "Theme (Ironsmith)"
+      },
+      "character": {
+        "role_label": "Character Role (Ironsmith)",
+        "goal_label": "Character Goal (Ironsmith)",
+        "descriptor_label": "Character Descriptor (Ironsmith)"
+      },
+      "name": {
+        "other": {
+          "giants_label": "Giants (Ironsmith)",
+          "varou_label": "Varou (Ironsmith)",
+          "trolls_label": "Trolls (Ironsmith)"
+        },
+        "ironlander_label": "Ironlander Names (Ironsmith)",
+        "elf_label": "Elf Names (Ironsmith)"
+      },
+      "place": {
+        "location_label": "Location (Ironsmith)",
+        "coastal_waters_location_label": "Coastal Waters Location (Ironsmith)",
+        "descriptor_label": "Location Descriptor (Ironsmith)"
+      },
+      "settlement": {
+        "quick_name": {
+          "prefix_label": "Prefix (Ironsmith)",
+          "suffix_label": "Suffix (Ironsmith)"
+        },
+        "trouble_label": "Settlement Trouble (Ironsmith)"
+      },
+      "turning_point": {
+        "combat_action_label": "Combat Action (Ironsmith)",
+        "mystic_backlash_label": "Mystic Backlash (Ironsmith)",
+        "major_plot_twist_label": "Major Plot Twist (Ironsmith)"
+      },
+      "corruption_label": "Corruption",
+      "corruption": {
+        "compulsion_label": "Compulsion",
+        "fear_label": "Fear",
+        "physical_sign_label": "Physical Sign",
+        "quirk_label": "Quirk",
+        "supernatural_sign_label": "Supernatural Sign",
+        "type_of_evidence_of_corruption_label": "Type of Evidence of Corruption",
+        "typical_npc_reaction_label": "Typical NPC Reaction"
+      },
+      "monster_hunting_label": "Monster Hunting",
+      "monster_hunting": {
+        "design_the_monster_label": "Design the Monster",
+        "design_the_monster": {
+          "exploitable_weakness_label": "Exploitable Weakness",
+          "likelihood_of_correct_ability_label": "Likelihood of Correct Ability",
+          "likelihood_of_correct_characteristic_label": "Likelihood of Correct Characteristic",
+          "likelihood_of_correct_primary_form_label": "Likelihood of Correct Primary Form",
+          "likelihood_of_correct_size_label": "Likelihood of Correct Size",
+          "primary_ability_label": "Primary Ability",
+          "primary_characteristic_label": "Primary Characteristic",
+          "primary_form_label": "Primary Form",
+          "size_label": "Size"
+        },
+        "ending_the_fight_label": "Ending the Fight",
+        "ending_the_fight": {
+          "on_a_strong_hit_the_monster_label": "On a Strong Hit The Monster....",
+          "on_a_weak_hit_but_label": "On a Weak Hit But..."
+        },
+        "heed_the_call_label": "Heed the Call",
+        "heed_the_call": {
+          "how_have_people_tried_to_stop_the_monster_label": "How Have People Tried to Stop the Monster?",
+          "what_has_the_monster_done_label": "What Has the Monster Done?",
+          "what_is_the_dominant_attitude_of_the_people_label": "What is the Dominant Attitude of the People?"
+        },
+        "milestones_label": "Milestones",
+        "milestones": {
+          "find_an_opposing_viewpoint_label": "Find an Opposing Viewpoint",
+          "find_an_opposing_viewpoint": {
+            "actor_label": "Actor",
+            "wants_to_label": "Wants to...",
+            "why_label": "Why?"
+          },
+          "find_the_mounting_pressure_label": "Find the Mounting Pressure",
+          "find_the_mounting_pressure": {
+            "and_its_getting_worse_because_label": "And It's Getting Worse Because...",
+            "but_label": "But...",
+            "the_monster_wants_to_label": "The Monster Wants to..."
+          },
+          "tracks_label": "Tracks",
+          "tracks": {
+            "age_label": "Age",
+            "sign_label": "Sign"
+          },
+          "uncover_a_secret_label": "Uncover a Secret",
+          "uncover_a_secret": {
+            "actor_label": "Actor",
+            "secretly_does_label": "Secretly Does...",
+            "why_label": "Why?"
+          }
+        }
+      },
+      "moves_label": "Moves",
+      "moves": {
+        "pay_the_price_label": "Pay the Price (Ironsmith)"
+      },
+      "vows_and_milestones_label": "Vows and Milestones",
+      "vows_and_milestones": {
+        "active_opposition_label": "Active Opposition",
+        "difficulty_level_label": "Difficulty Level",
+        "method_of_making_headway_label": "Method of Making Headway",
+        "narrative_conflict_label": "Narrative Conflict",
+        "obstacles_to_overcome_label": "Obstacles to Overcome",
+        "challenges_to_noble_virtue_label": "Challenges to Noble Virtue",
+        "challenges_to_noble_virtue": {
+          "loss_of_label": "Loss of...",
+          "challenging_the_virtue_of_label": "Challenging the Virtue of..."
+        },
+        "fantasy_quest_label": "Fantasy Quest",
+        "fantasy_quest": {
+          "alternate_fantasy_quests_label": "Alternate Fantasy Quests",
+          "archetype_label": "Archetype",
+          "modifier_label": "Modifier"
+        },
+        "grim_quest_label": "Grim Quest",
+        "grim_quest": {
+          "burden_label": "Burden",
+          "grim_quest_label": "Grim Quest"
+        },
+        "mystery_vow_label": "Mystery Vow",
+        "mystery_vow": {
+          "clue_relates_to_label": "Clue Relates To...",
+          "culprits_past_location_label": "Culprit's Past Location",
+          "item_of_narrative_significance_label": "Item of Narrative Significance",
+          "obstacle_label": "Obstacle",
+          "premise_label": "Premise",
+          "topic_of_info_label": "Topic of Info",
+          "type_of_info_label": "Type of Info",
+          "who_committed_the_crime_label": "Who Committed the Crime",
+          "why_the_crime_was_committed_label": "Why the Crime was Committed"
+        },
+        "one_shot_label": "One-Shot",
+        "one_shot": {
+          "added_pressure_label": "Added Pressure",
+          "inciting_incident_label": "Inciting Incident",
+          "location_label": "Location"
+        }
+      },
+      "flavor_packs_label": "Flavor Pack Oracles",
+      "flavor_packs": {
+        "african_label": "African Oracles",
+        "african": {
+          "grassland_settlement_names_label": "Grassland Settlement Names",
+          "grasslander_names_label": "Grasslander Names",
+          "regions_of_the_grasslands_label": "Regions of the Grasslands"
+        },
+        "indian_label": "Indian Oracles",
+        "indian": {
+          "tigerlander_names_traditional_female_label": "Tigerlander Names: Traditional Female",
+          "tigerlander_names_traditional_male_label": "Tigerlander Names: Traditional Male",
+          "regions_of_the_tigerlands_label": "Regions of the Tigerlands",
+          "tigerland_settlement_names_label": "Tigerland Settlement Names"
+        },
+        "japanese_label": "Japanese Oracles",
+        "japanese": {
+          "firelander_names_traditional_male_label": "Firelander Names: Traditional Male",
+          "firelander_names_traditional_female_label": "Firelander Names: Traditional Female",
+          "fireland_coastal_location_label": "Fireland Coastal Location",
+          "fireland_location_label": "Fireland Location",
+          "regions_of_the_firelands_label": "Regions of the Firelands",
+          "settlement_name_prefix_meaning_label": "Settlement Name Prefix (Meaning)",
+          "settlement_name_suffix_meaning_label": "Settlement Name Suffix (Meaning)"
+        },
+        "norse_label": "Norse Oracles",
+        "norse": {
+          "elder_futhark_runes_as_oracles_label": "Elder Futhark (Runes as Oracles)",
+          "icelander_names_traditional_female_label": "Icelander Names: Traditional Female",
+          "icelander_names_traditional_male_label": "Icelander Names: Traditional Male",
+          "regions_of_the_icelands_label": "Regions of the Icelands"
+        },
+        "south_american_label": "South American Oracles",
+        "south_american": {
+          "jungleland_settlement_names_label": "Jungleland Settlement Names",
+          "junglelander_names_label": "Junglelander Names",
+          "regions_of_the_junglelands_label": "Regions of the Junglelands"
+        }
+      }
+    },
+    "delve": {
+      "character": {
+        "activity_label": "Activity (Ironsmith)",
+        "disposition_label": "Disposition (Ironsmith)",
+        "npc_plot_knowledge_type_of_information_label": "NPC Plot Knowledge: Type of Information",
+        "npc_plot_knowledge_topic_of_information_label": "NPC Plot Knowledge: Topic of Information",
+        "npc_random_conversation_label": "NPC Random Conversation"
+      },
+      "combat_event": {
+        "method_label": "Method (Ironsmith)",
+        "target_label": "Target (Ironsmith)"
+      },
+      "feature": {
+        "aspect_label": "Aspect (Ironsmith)",
+        "focus_label": "Focus (Ironsmith)"
+      },
+      "monstrosity": {
+        "abilities_label": "Abilities (Ironsmith)",
+        "characteristics_label": "Characteristics (Ironsmith)"
+      },
+      "site_name": {
+        "description_label": "Description (Ironsmith)",
+        "detail_label": "Detail (Ironsmith)",
+        "namesake_label": "Namesake (Ironsmith)"
+      },
+      "site_nature": {
+        "danger_result_label": "Danger Result"
+      },
+      "threat": {
+        "undead_uprising_label": "Undead Uprising",
+        "undead_uprising": {
+          "accompanying_signs_or_portents_label": "Accompanying Signs or Portents",
+          "the_undead_label": "The Undead..."
+        }
+      },
+      "trap": {
+        "event_label": "Event (Ironsmith)",
+        "component_label": "Component (Ironsmith)"
+      }
+    },
+    "SETTINGS": {
+      "OracleTree": {
+        "Name": "Enable Oracles in Default Tree",
+        "Hint": "Add the Ironsmith oracles to the oracle tree of the character sheet. The Ironsworn and/or Delve rulesets must also be enabled."
+      },
+      "MoveOracles": {
+        "Name": "Add Ironsmith oracles to moves",
+        "Hint": "Pay the Price offers the Ironsmith version of its oracle beside its own, and Reveal a Danger offers the Ironsmith Danger Result: on the move, its chat card, its roll result and the menu of a link to it. An Ironsmith oracle split across three tables rolls one of them at random. Requires a version of the Ironsworn & Starforged system with move oracle extensions."
+      },
+      "CharacterNames": {
+        "Name": "Names for new Ironsworn characters",
+        "Hint": "The name the Create Actor dialog rolls for a new Ironsworn character. Requires a version of the Ironsworn & Starforged system with character name extensions.",
+        "Choices": {
+          "rulebook": "Ironlander Names (rulebook)",
+          "ironlander": "Ironlander Names (Ironsmith)",
+          "elf": "Elf Names (Ironsmith)",
+          "grassland": "Grasslander Names (African Pack)",
+          "tigerland": "Tigerlander Names (Indian Pack)",
+          "fireland": "Firelander Names (Japanese Pack)",
+          "iceland": "Icelander Names (Norse Pack)",
+          "jungleland": "Junglelander Names (South American Pack)"
+        }
+      }
+    },
+    "MOVE": {
+      "Title": "{title} (Ironsmith)"
+    }
+  }
+}

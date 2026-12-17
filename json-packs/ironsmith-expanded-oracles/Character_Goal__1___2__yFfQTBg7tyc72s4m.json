@@ -897,8 +897,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -907,7 +906,7 @@
     "coreVersion": "13.351",
     "createdTime": 1695791160128,
     "modifiedTime": 1786335291107,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

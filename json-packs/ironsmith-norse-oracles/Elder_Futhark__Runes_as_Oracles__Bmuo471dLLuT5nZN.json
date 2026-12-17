@@ -420,7 +420,7 @@
     },
     {
       "range": [
-        64,
+        65,
         68
       ],
       "_id": "4gSvgwNOAhoo2bNQ",
@@ -661,8 +661,7 @@
   "folder": null,
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "e1Oag2SXzEND5oPH": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -673,7 +672,7 @@
     "coreVersion": "13.351",
     "createdTime": 1709601815616,
     "modifiedTime": 1709602057394,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "lastModifiedBy": null,
     "compendiumSource": "RollTable.Bmuo471dLLuT5nZN",
     "duplicateSource": null,
     "exportSource": null

@@ -2,6 +2,22 @@
 
 [Ironsmith Compendiums for Ironsworn](https://foundryvtt.com/packages/ironsmith-expanded-oracles)
 
+## [3.0.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-12-17)
+
+* Rewrote the module's code. The oracle trees are now data (`esmodules/oracle-data.js`) merged into the system's Ironsworn and Delve trees by Datasworn id, instead of a long script that looked folders up by their displayed names.
+  * Each Ironsmith oracle that expands a rulebook oracle, such as `Action (Ironsmith)`, is listed right after it instead of at the end of its folder. The tree holds the same oracles and tables as before.
+  * The trees are rebuilt whenever the system's rulesets change, instead of only once.
+  * Nothing is logged at startup, and nothing is registered under other systems.
+* Add the `Add Ironsmith oracles to moves` game setting, off by default: Pay the Price offers `Pay the Price (Ironsmith)` and the Delve Reveal a Danger offers the Ironsmith `Danger Result`. Requires a version of the Ironsworn & Starforged system with move oracle extensions.
+* Add the `Names for new Ironsworn characters` game setting: the Create Actor dialog can roll a new Ironsworn character's name on the Ironsmith Ironlander or Elf Names, or a flavor pack's names, instead of the rulebook's. Requires a version of the Ironsworn & Starforged system with character name extensions.
+* Updated the Action Roll and Progress Roll macros so they no longer log deprecation warnings in Foundry v13 and v14. Closing their dialog without confirming now rolls nothing. Fixed the Action Roll's chat heading.
+* The Ask the Oracle macros no longer leave a global variable behind.
+* Gave `Danger Result`, `Difficulty Level`, `Primary Ability`, `Primary Characteristic`, `Primary Form` and `Size` their missing `1d100` formula.
+* Fixed ranges in `Primary Form` (Mammal is 21 - 50) and `Elder Futhark (Runes as Oracles)` (Tiwaz is 65 - 68).
+* Removed the exporting user's id from the ownership and last-modified fields of every compendium entry.
+* Added validation of the compendium sources, macros and oracle trees to the build, unit tests (Vitest) and CI.
+* Moved the one-off migration script to `script/migrations/`.
+
 ## [2.4.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-09)
 
 * Reorganize Folders and Names.

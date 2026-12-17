@@ -140,8 +140,7 @@
   "displayRoll": true,
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "e1Oag2SXzEND5oPH": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -150,11 +149,11 @@
     "coreVersion": "13.351",
     "createdTime": 1702687435504,
     "modifiedTime": 1702687520458,
-    "lastModifiedBy": "e1Oag2SXzEND5oPH",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "formula": "",
+  "formula": "1d100",
   "_key": "!tables!P2iBppnx0884EteE"
 }

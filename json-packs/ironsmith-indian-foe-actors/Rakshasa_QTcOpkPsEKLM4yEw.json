@@ -25,8 +25,7 @@
         "clockMax": 6
       },
       "ownership": {
-        "default": 0,
-        "UxRPXT7DZJSEuDW6": 3
+        "default": 0
       },
       "_stats": {
         "compendiumSource": null,
@@ -36,7 +35,7 @@
         "systemVersion": "1.25.0",
         "createdTime": null,
         "modifiedTime": 1741382794142,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "_key": "!actors.items!QTcOpkPsEKLM4yEw.TcvH9NHitjyhEqws"
@@ -51,8 +50,7 @@
     "dfid": ""
   },
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "prototypeToken": {
     "name": "Rakshasa",
@@ -156,7 +154,7 @@
     "systemVersion": "1.25.0",
     "createdTime": 1741382544715,
     "modifiedTime": 1741382890181,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,

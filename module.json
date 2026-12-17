@@ -19,165 +19,175 @@
       "url": "https://playeveryrole.com/"
     }
   ],
+  "esmodules": [
+    "esmodules/oracles.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
   "packs": [
     {
       "name": "ironsmithexpandedoracles",
       "label": "Ironsmith Oracles",
-      "path": "./packs/ironsmith-expanded-oracles",
+      "path": "packs/ironsmith-expanded-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsmithexpandedoraclesmacros",
       "label": "Ironsmith Macros",
-      "path": "./packs/ironsmith-expanded-oracles-macros",
+      "path": "packs/ironsmith-expanded-oracles-macros",
       "type": "Macro",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithsitedomains",
       "label": "Ironsmith Site Domains",
-      "path": "./packs/ironsmith-site-domains",
+      "path": "packs/ironsmith-site-domains",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithsitethemes",
       "label": "Ironsmith Site Themes",
-      "path": "./packs/ironsmith-site-themes",
+      "path": "packs/ironsmith-site-themes",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithassets",
       "label": "Ironsmith Assets",
-      "path": "./packs/ironsmith-assets",
+      "path": "packs/ironsmith-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithmoves",
       "label": "Ironsmith Moves",
-      "path": "./packs/ironsmith-moves",
+      "path": "packs/ironsmith-moves",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithfoeactors",
       "label": "Ironsmith Foe Actors",
-      "path": "./packs/ironsmith-foe-actors",
+      "path": "packs/ironsmith-foe-actors",
       "type": "Actor",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithjapanesefoeactors",
       "label": "Ironsmith Japanese Foe Actors",
-      "path": "./packs/ironsmith-japanese-foe-actors",
+      "path": "packs/ironsmith-japanese-foe-actors",
       "type": "Actor",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithjapaneseassets",
       "label": "Ironsmith Japanese Assets",
-      "path": "./packs/ironsmith-japanese-assets",
+      "path": "packs/ironsmith-japanese-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithjapaneseoracles",
       "label": "Ironsmith Japanese Oracles",
-      "path": "./packs/ironsmith-japanese-oracles",
+      "path": "packs/ironsmith-japanese-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsmithindianfoeactors",
       "label": "Ironsmith Indian Foe Actors",
-      "path": "./packs/ironsmith-indian-foe-actors",
+      "path": "packs/ironsmith-indian-foe-actors",
       "type": "Actor",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithindianassets",
       "label": "Ironsmith Indian Assets",
-      "path": "./packs/ironsmith-indian-assets",
+      "path": "packs/ironsmith-indian-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithindianoracles",
       "label": "Ironsmith Indian Oracles",
-      "path": "./packs/ironsmith-indian-oracles",
+      "path": "packs/ironsmith-indian-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsmithafricanfoeactors",
       "label": "Ironsmith African Foe Actors",
-      "path": "./packs/ironsmith-african-foe-actors",
+      "path": "packs/ironsmith-african-foe-actors",
       "type": "Actor",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithafricanassets",
       "label": "Ironsmith African Assets",
-      "path": "./packs/ironsmith-african-assets",
+      "path": "packs/ironsmith-african-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithafricanoracles",
       "label": "Ironsmith African Oracles",
-      "path": "./packs/ironsmith-african-oracles",
+      "path": "packs/ironsmith-african-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsmithsouthamericanfoeactors",
       "label": "Ironsmith South American Foe Actors",
-      "path": "./packs/ironsmith-south-american-foe-actors",
+      "path": "packs/ironsmith-south-american-foe-actors",
       "type": "Actor",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithsouthamericanassets",
       "label": "Ironsmith South American Assets",
-      "path": "./packs/ironsmith-south-american-assets",
+      "path": "packs/ironsmith-south-american-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithsouthamericanoracles",
       "label": "Ironsmith South American Oracles",
-      "path": "./packs/ironsmith-south-american-oracles",
+      "path": "packs/ironsmith-south-american-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsmithnorsefoeactors",
       "label": "Ironsmith Norse Foe Actors",
-      "path": "./packs/ironsmith-norse-foe-actors",
+      "path": "packs/ironsmith-norse-foe-actors",
       "type": "Actor",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithnorseassets",
       "label": "Ironsmith Norse Assets",
-      "path": "./packs/ironsmith-norse-assets",
+      "path": "packs/ironsmith-norse-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     },
     {
       "name": "ironsmithnorseoracles",
       "label": "Ironsmith Norse Oracles",
-      "path": "./packs/ironsmith-norse-oracles",
+      "path": "packs/ironsmith-norse-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsworncustomoracles",
       "label": "Ironsworn Custom Oracles",
-      "path": "./packs/ironsworn-custom-oracles",
+      "path": "packs/ironsworn-custom-oracles",
       "type": "RollTable"
     },
     {
       "name": "ironsworncustomassets",
       "label": "Ironsworn Custom Assets",
-      "path": "./packs/ironsworn-custom-assets",
+      "path": "packs/ironsworn-custom-assets",
       "type": "Item",
       "system": "foundry-ironsworn"
     }
@@ -249,17 +259,14 @@
       ]
     }
   ],
-  "esmodules": [
-    "./esmodules/oracles.js"
-  ],
+  "relationships": {
+    "systems": []
+  },
   "manifest": "#{MANIFEST}#",
   "url": "#{URL}#",
   "download": "#{DOWNLOAD}#",
   "license": "https://raw.githubusercontent.com/jendave/ironsmith-compendiums/main/LICENSE",
   "changelog": "https://raw.githubusercontent.com/jendave/ironsmith-compendiums/main/CHANGELOG.md",
   "readme": "https://raw.githubusercontent.com/jendave/ironsmith-compendiums/main/README.md",
-  "bugs": "https://github.com/jendave/ironsmith-compendiums/issues",
-  "relationships": {
-    "systems": []
-  }
+  "bugs": "https://github.com/jendave/ironsmith-compendiums/issues"
 }

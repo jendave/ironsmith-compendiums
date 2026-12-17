@@ -28,7 +28,7 @@ A FoundryVTT module including compendiums for the Ironsmith supplements by [Eric
 
 ## Module Installation
 
-To install the module, search for `Ironsmith` or `Ironsworn` in the `Add-On Modules` tab of of the Foundry VTT game setup screen. Then click on `Install`.
+To install the module, search for `Ironsmith` or `Ironsworn` in the `Add-On Modules` tab of the Foundry VTT game setup screen. Then click on `Install`.
 
 Or use this URL and click on `Install`:
 
@@ -40,7 +40,7 @@ https://github.com/jendave/ironsmith-compendiums/releases/latest/download/module
 
 ### Oracles
 
-By default, the Ironsmith Oracles will be integrated into the Oracle Tree in the Character Sheet. The Ironsworn Classic and/or Ironsworn Delve rulesets must be enabled.
+By default, the Ironsmith Oracles will be integrated into the Oracle Tree in the Character Sheet. The Ironsworn Classic and/or Ironsworn Delve rulesets must be enabled. Each Ironsmith oracle that expands a rulebook oracle, such as `Action (Ironsmith)`, is listed right after it, and the Ironsmith-only oracles (`Corruption`, `Monster Hunting`, `Vows and Milestones`, the `Flavor Pack Oracles` and the Delve `Undead Uprising` threat) get their own folders.
 
 ![Character Sheet - Oracles Tree](https://github.com/jendave/ironsmith-compendiums/blob/main/docs/oracle-tree-character-sheet.jpg?raw=true)
 
@@ -52,9 +52,18 @@ The Oracles can also be added to the character sheet by using the `Custom Folder
 
 Macros for Dice rolling can be found in the `Ironsmith Expanded Oracles Macros` compendium. Drag and drop any you need into the macro toolbar. Macros use the current `Roll Mode` when executed.
 
+### Ironsmith Oracles on Moves and Character Names
+
+Two more game settings bring the Ironsmith tables into the Ironsworn & Starforged dialogs. Both need a version of the system with the move oracle and character name extensions, and both change nothing until you turn them on.
+
+* `Add Ironsmith oracles to moves`: Pay the Price offers `Pay the Price (Ironsmith)` beside its own oracle, and the Delve Reveal a Danger offers the Ironsmith `Danger Result (Ironsmith)`. They show on the move sheet, the move's chat card, its roll result and the menu of a link to the move. Pay the Price (Ironsmith) is split across three tables, (1 - 2), (3 - 4) and (5 - 6), and one of them is rolled at random. The Starforged Pay the Price is left alone.
+* `Names for new Ironsworn characters`: the table the `Create Actor` dialog rolls a new Ironsworn character's name on. Choose the rulebook's Ironlander Names (the default), the Ironsmith Ironlander or Elf Names, or the names of one of the flavor packs: Grasslander, Tigerlander, Firelander, Icelander or Junglelander. Tables in several parts, or kept apart by gender, roll one of them at random. Starforged characters keep their own names.
+
+Ironsmith's Site Themes and Domains can be dragged onto a Delve site's theme and domain slots from their compendiums.
+
 ### Optional Installation - Use Custom Folders to add Character Sheet Oracles
 
-* If integrating the Ironsmith Oracles directly into the default Oracle Tree if not desired, then use this method to add the Ironsmith Oracles.
+* If integrating the Ironsmith Oracles directly into the default Oracle Tree is not desired, then use this method to add the Ironsmith Oracles.
 * If it does not already exist, create a `Custom Oracles` folder in `Rollable Tables` tab called:
   * `Custom Oracles` - EN
   * `Oráculos personalizados` - ES
@@ -68,7 +77,7 @@ Open the `Ironsmith Expanded Oracles` or `Pack Oracles` compendiums and copy the
 
 The Oracles will be available in the Character sheet under `Custom Oracles`.
 
-![Character Sheet - Custom Oracles](https://github.com/jendave/ironsmith-compendiums/blob/main//docs/custom-oracles-character-sheet.jpg?raw=true)
+![Character Sheet - Custom Oracles](https://github.com/jendave/ironsmith-compendiums/blob/main/docs/custom-oracles-character-sheet.jpg?raw=true)
 
 ### Site Themes and Domains
 
@@ -100,6 +109,14 @@ Copy the desired foes from the `Ironsmith Foes` or `Pack Foes` compendiums into 
     * ![Items - Custom Moves](https://github.com/jendave/ironsmith-compendiums/blob/main/docs/custom-moves-items.jpg?raw=true)
   * The Moves will be available in the Character sheet under `Custom Moves`.
     * ![Character Sheet - Custom Moves](https://github.com/jendave/ironsmith-compendiums/blob/main/docs/custom-moves-character-sheet.jpg?raw=true)
+
+## Development
+
+* `npm test` runs the unit tests (Vitest).
+* `npm run validate` checks the manifest, the compendium sources, roll table ranges (paired self-link "Roll twice" copies allowed), links, exported user ids and the macros (they parse, assign no undeclared globals and call no deprecated v13/v14 APIs). It also checks the oracle trees in `esmodules/oracle-data.js`: each table is in the compendium it is looked up in, and each node the system lacks has a label in `lang/en.json`, as does every `IRONSMITH.` key the code names. Links into foundry-ironsworn, and the system's own Ironsworn and Delve oracles, are checked when that project is checked out alongside this one.
+* `npm run build` validates, then assembles the module under `dist/` and compiles `json-packs/` into `dist/packs/`. Close Foundry first if it has the packs open.
+* `npm run check` runs the tests and the build, as CI does.
+* One-off scripts are in `script/migrations/`.
 
 ## Troubleshooting
 
