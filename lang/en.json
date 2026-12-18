@@ -250,6 +250,10 @@
     },
     "MOVE": {
       "Title": "{title} (Ironsmith)"
+    },
+    "SITE": {
+      "OpenThemes": "Open Ironsmith Site Themes",
+      "OpenDomains": "Open Ironsmith Site Domains"
     }
   }
 }

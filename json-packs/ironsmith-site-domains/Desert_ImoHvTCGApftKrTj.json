@@ -2,7 +2,7 @@
   "name": "Desert",
   "type": "delve-domain",
   "_id": "ImoHvTCGApftKrTj",
-  "img": "icons/svg/item-bag.svg",
+  "img": "modules/ironsmith-expanded-oracles/assets/desert.svg",
   "system": {
     "summary": "Sand, rocks, and heat everywhere",
     "description": "<div class=\"page\" title=\"Page 247\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Hot, dry landscapes are not the norm in the Ironlands, but they do exist. The unfamiliarity of these sites cause them to be even more dangerous to the Ironlanders who seek to cross or explore them. The extreme heat of the day is followed by the extreme cold in the night with no moderation between the two.</p>\n<div class=\"page\" title=\"Page 247\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Traversing a desert takes grit and determination, but most importantly, water. Many a traveler has had their wits dulled by dehydration making them a prime target for those denizens adapted to these harsh environments.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",

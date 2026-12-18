@@ -59,8 +59,6 @@ Two more game settings bring the Ironsmith tables into the Ironsworn & Starforge
 * `Add Ironsmith oracles to moves`: Pay the Price offers `Pay the Price (Ironsmith)` beside its own oracle, and the Delve Reveal a Danger offers the Ironsmith `Danger Result (Ironsmith)`. They show on the move sheet, the move's chat card, its roll result and the menu of a link to the move. Pay the Price (Ironsmith) is split across three tables, (1 - 2), (3 - 4) and (5 - 6), and one of them is rolled at random. The Starforged Pay the Price is left alone.
 * `Names for new Ironsworn characters`: the table the `Create Actor` dialog rolls a new Ironsworn character's name on. Choose the rulebook's Ironlander Names (the default), the Ironsmith Ironlander or Elf Names, or the names of one of the flavor packs: Grasslander, Tigerlander, Firelander, Icelander or Junglelander. Tables in several parts, or kept apart by gender, roll one of them at random. Starforged characters keep their own names.
 
-Ironsmith's Site Themes and Domains can be dragged onto a Delve site's theme and domain slots from their compendiums.
-
 ### Optional Installation - Use Custom Folders to add Character Sheet Oracles
 
 * If integrating the Ironsmith Oracles directly into the default Oracle Tree is not desired, then use this method to add the Ironsmith Oracles.
@@ -81,7 +79,9 @@ The Oracles will be available in the Character sheet under `Custom Oracles`.
 
 ### Site Themes and Domains
 
-Copy the desired themes and domains from the Ironsmith Site compendiums into the `Items` tab in FoundryVTT.
+An empty theme or domain slot on a Delve site sheet has `Open Ironsmith Site Themes` or `Open Ironsmith Site Domains` buttons beside the system's `Open Compendium`. Drag a theme or domain from the compendium onto the slot. This needs a version of the Ironsworn & Starforged system with site compendium extensions; without it, open the Ironsmith Site compendiums from the `Compendium Packs` tab instead.
+
+Themes and domains can also be copied from the Ironsmith Site compendiums into the `Items` tab in FoundryVTT.
 
 ### Foes
 

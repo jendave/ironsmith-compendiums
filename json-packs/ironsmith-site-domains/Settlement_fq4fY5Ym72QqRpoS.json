@@ -2,7 +2,7 @@
   "name": "Settlement",
   "type": "delve-domain",
   "_id": "fq4fY5Ym72QqRpoS",
-  "img": "icons/svg/item-bag.svg",
+  "img": "modules/ironsmith-expanded-oracles/assets/huts-village.svg",
   "system": {
     "summary": "Multiple structures fill this place.",
     "description": "<div class=\"page\" title=\"Page 251\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>While most settlements in the Ironlands are inhabited and active, there are those who have been recently abandoned for unknown reasons. Bestial denizens quickly take over these sites knowing they are once again at the top of the food chain.</p>\n<div class=\"page\" title=\"Page 251\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Infiltrating an enemy settlement takes guile and cunning to avoid discovery. Enemy guards are always on patrol and anything suspicious can raise the level of alert.</p>\n<div class=\"page\" title=\"Page 251\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Exploring an abandoned settlement takes sharp wits to find out how the settlement met its doom and how to avoid that same doom yourself. Often small items left behind can give a clue as to nature of the settlement's downfall.</p>\n<div class=\"page\" title=\"Page 251\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Some Ironlanders have attempted to re-take abandoned settlements only to find the area infested with horrors.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",

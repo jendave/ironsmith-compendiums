@@ -2,7 +2,7 @@
   "name": "Sea Voyage",
   "type": "delve-domain",
   "_id": "i20H1kgCHLI6lIP0",
-  "img": "icons/svg/item-bag.svg",
+  "img": "modules/ironsmith-expanded-oracles/assets/drakkar.svg",
   "system": {
     "summary": "At the mercy of the winds and currents",
     "description": "<div class=\"page\" title=\"Page 250\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Driving winds form perilous swells that can overtake any craft at sea. The darkness and mist hide dangerous reefs and denizens in both the shallows and the depths of the ocean. Masters of the seafaring folk of the Ironlands know that the only true master of the seas is the sea herself.</p>\n<div class=\"page\" title=\"Page 250\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Pirates prowl the area for vulnerable vessels as do the larger sea creatures who have learned that Ironlanders make good meals. While a small island or bay may provide momentary respite, one never knows what the fickleness of the sea will bring next.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",

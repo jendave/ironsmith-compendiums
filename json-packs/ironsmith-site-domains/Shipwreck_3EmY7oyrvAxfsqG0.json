@@ -2,7 +2,7 @@
   "name": "Shipwreck",
   "type": "delve-domain",
   "_id": "3EmY7oyrvAxfsqG0",
-  "img": "icons/svg/item-bag.svg",
+  "img": "modules/ironsmith-expanded-oracles/assets/ship-wreck.svg",
   "system": {
     "summary": "A huge ship crashed upon rocks or reef.",
     "description": "<div class=\"page\" title=\"Page 252\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Whether dashed upon a rocky shoreline by relentless waves or ground to a halt atop an unseen reef, shipwrecks make tempting targets for those who are opportunistic. Unfortunately, this means that any exploration of such a site comes with the risk of running into other like-minded opportunists such as pirates, sharks, or other denizens who see the value of a new home among the waves.</p>\n<div class=\"page\" title=\"Page 252\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Making your way through a shipwreck can be especially dangerous as the ship itself can still list and lurch with the waves. Not to mention the haphazard destruction caused within the vessel or the holes in the hull that have let in both water and denizen alike.</p>\n<div class=\"page\" title=\"Page 252\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>One may delve into a&nbsp;shipwreck in search of a fabled treasure only to find the desired object has sunk to the inky depths below.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",

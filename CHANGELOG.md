@@ -10,6 +10,7 @@
   * Nothing is logged at startup, and nothing is registered under other systems.
 * Add the `Add Ironsmith oracles to moves` game setting, off by default: Pay the Price offers `Pay the Price (Ironsmith)` and the Delve Reveal a Danger offers the Ironsmith `Danger Result`. Requires a version of the Ironsworn & Starforged system with move oracle extensions.
 * Add the `Names for new Ironsworn characters` game setting: the Create Actor dialog can roll a new Ironsworn character's name on the Ironsmith Ironlander or Elf Names, or a flavor pack's names, instead of the rulebook's. Requires a version of the Ironsworn & Starforged system with character name extensions.
+* The Delve site sheet's empty theme and domain slots offer the Ironsmith Site Themes and Site Domains compendiums beside the system's own. Requires a version of the Ironsworn & Starforged system with site compendium extensions.
 * Updated the Action Roll and Progress Roll macros so they no longer log deprecation warnings in Foundry v13 and v14. Closing their dialog without confirming now rolls nothing. Fixed the Action Roll's chat heading.
 * The Ask the Oracle macros no longer leave a global variable behind.
 * Gave `Danger Result`, `Difficulty Level`, `Primary Ability`, `Primary Characteristic`, `Primary Form` and `Size` their missing `1d100` formula.

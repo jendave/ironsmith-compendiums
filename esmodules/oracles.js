@@ -1,6 +1,7 @@
 /**
  * Adds the Ironsmith oracles to the Ironsworn & Starforged character sheet's Ironsworn and Delve oracle trees, and (see
- * move-oracles.js) to moves and new Ironsworn characters' names.
+ * move-oracles.js) to moves and new Ironsworn characters' names, and (see site-compendiums.js) its Site Themes and
+ * Domains compendiums to the Delve site sheet.
  *
  * A tree gets them while the "Enable Oracles in Default Tree" setting and the system's ruleset for that tree are both
  * on. On other systems nothing is registered, and nothing is logged anywhere.
@@ -10,6 +11,7 @@ import { MODULE_ID, ORACLE_TREE_SETTING, RULESETS, SYSTEM_ID } from "./constants
 import { initMoveOracles } from "./move-oracles.js";
 import { ORACLE_DATA } from "./oracle-data.js";
 import { mergeOracleTrees } from "./oracle-tree.js";
+import { initSiteCompendiums } from "./site-compendiums.js";
 
 /** Register the "Enable Oracles in Default Tree" setting. Changing it reloads the world to rebuild the trees. */
 export function registerSettings() {
@@ -42,6 +44,7 @@ if (globalThis.Hooks) {
         if (game.system?.id !== SYSTEM_ID) return;
         registerSettings();
         initMoveOracles();
+        initSiteCompendiums();
         // The system rebuilds its trees from scratch whenever its rulesets change, so the merge follows each rebuild.
         Hooks.on("ironswornOracleTreesReady", addIronsmithOracles);
     });
