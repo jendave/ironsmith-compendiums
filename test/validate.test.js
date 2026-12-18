@@ -3,11 +3,13 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import {
+    checkImages,
     checkMacro,
     checkPersonalIds,
-    checkTranslations,
     checkTableRanges,
     checkTableResults,
+    checkTranslations,
+    filePaths,
     formatRanges,
     linkTargets,
     validate
@@ -133,6 +135,34 @@ describe("linkTargets", () => {
             results: [{ documentUuid: "Compendium.m.p.RollTable.c" }]
         };
         expect(linkTargets(doc)).toEqual(["m.p.Item.a", "m.p.b", "m.p.RollTable.c"]);
+    });
+});
+
+describe("filePaths", () => {
+    it("finds image fields and images in HTML, but not web addresses", () => {
+        const doc = {
+            img: "modules/m/a.svg",
+            system: { description: '<p><img src="modules/m/b.webp"><img src="https://x/y.png"></p>' }
+        };
+        expect(filePaths(doc).sort()).toEqual(["modules/m/a.svg", "modules/m/b.webp"]);
+    });
+});
+
+describe("checkImages", () => {
+    const root = path.resolve(import.meta.dirname, "..");
+    const pack = (doc) => new Map([["p", { entries: [{ file: path.join(root, "json-packs/p/x.json"), doc }] }]]);
+
+    it("reports a missing module image, an image from elsewhere, and assets nothing uses", () => {
+        const doc = {
+            img: "modules/ironsmith-expanded-oracles/assets/missing.svg",
+            items: [{ img: "worlds/w/a.png" }, { img: "icons/svg/book.svg" }]
+        };
+        const { errors } = checkImages(root, pack(doc));
+        expect(errors.slice(0, 2)).toEqual([
+            "json-packs/p/x.json: modules/ironsmith-expanded-oracles/assets/missing.svg does not exist",
+            "json-packs/p/x.json: worlds/w/a.png is not in this module or the system"
+        ]);
+        expect(errors).toContain("assets/caldera.svg is not used; remove it");
     });
 });
 

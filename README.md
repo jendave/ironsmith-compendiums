@@ -83,6 +83,8 @@ An empty theme or domain slot on a Delve site sheet has `Open Ironsmith Site The
 
 Themes and domains can also be copied from the Ironsmith Site compendiums into the `Items` tab in FoundryVTT.
 
+Each Ironsmith theme and domain has its own icon, from [game-icons.net](https://game-icons.net/), which shows on the site sheet and in the compendium.
+
 ### Foes
 
 Copy the desired foes from the `Ironsmith Foes` or `Pack Foes` compendiums into the `Actors` tab in FoundryVTT.
@@ -113,7 +115,7 @@ Copy the desired foes from the `Ironsmith Foes` or `Pack Foes` compendiums into 
 ## Development
 
 * `npm test` runs the unit tests (Vitest).
-* `npm run validate` checks the manifest, the compendium sources, roll table ranges (paired self-link "Roll twice" copies allowed), links, exported user ids and the macros (they parse, assign no undeclared globals and call no deprecated v13/v14 APIs). It also checks the oracle trees in `esmodules/oracle-data.js`: each table is in the compendium it is looked up in, and each node the system lacks has a label in `lang/en.json`, as does every `IRONSMITH.` key the code names. Links into foundry-ironsworn, and the system's own Ironsworn and Delve oracles, are checked when that project is checked out alongside this one.
+* `npm run validate` checks the manifest, the compendium sources, roll table ranges (paired self-link "Roll twice" copies allowed), links, images (each one exists, and everything in `assets/` is used), exported user ids and the macros (they parse, assign no undeclared globals and call no deprecated v13/v14 APIs). It also checks the oracle trees in `esmodules/oracle-data.js`: each table is in the compendium it is looked up in, and each node the system lacks has a label in `lang/en.json`, as does every `IRONSMITH.` key the code names. Links into foundry-ironsworn, and the system's own Ironsworn and Delve oracles, are checked when that project is checked out alongside this one.
 * `npm run build` validates, then assembles the module under `dist/` and compiles `json-packs/` into `dist/packs/`. Close Foundry first if it has the packs open.
 * `npm run check` runs the tests and the build, as CI does.
 * One-off scripts are in `script/migrations/`.

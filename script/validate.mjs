@@ -241,6 +241,66 @@ export function linkTargets(doc) {
 }
 
 /**
+ * Every file path a document points at: `img`, `src` and texture fields, and `<img src>` in its HTML.
+ * @param {object} doc
+ * @returns {string[]}
+ */
+export function filePaths(doc) {
+    const paths = new Set();
+    const visit = (node) => {
+        if (!node || typeof node !== "object") return;
+        for (const [key, value] of Object.entries(node)) {
+            if (typeof value !== "string") visit(value);
+            else {
+                if (["img", "src"].includes(key) && value) paths.add(value);
+                for (const [, src] of value.matchAll(/<img[^>]*\ssrc="([^"]+)"/g)) paths.add(src);
+            }
+        }
+    };
+    visit(doc);
+    return [...paths].filter((file) => !/^(https?:|data:)/.test(file));
+}
+
+/**
+ * Check the images the packs use: each of this module's exists, each of the system's exists where foundry-ironsworn
+ * is checked out alongside, and every file in assets/ is used, since everything there ships in every release.
+ * @param {string} root   The project directory.
+ * @param {Map<string, {entries: {file: string, doc: object}[]}>} packs   The packs, by manifest name.
+ * @returns {{errors: string[], checked: number}}
+ */
+export function checkImages(root, packs) {
+    const errors = [];
+    const own = `modules/${MODULE_ID}/`;
+    const bases = { [own]: root, "systems/foundry-ironsworn/": path.resolve(root, "../foundry-ironsworn/system") };
+    const used = new Set();
+    let checked = 0;
+    for (const { entries } of packs.values()) {
+        for (const { file, doc } of entries) {
+            for (const src of filePaths(doc)) {
+                const prefix = Object.keys(bases).find((p) => src.startsWith(p));
+                if (!prefix) {
+                    // Core's icons ship with Foundry itself.
+                    if (!src.startsWith("icons/")) {
+                        errors.push(`${path.relative(root, file)}: ${src} is not in this module or the system`);
+                    }
+                    continue;
+                }
+                if (prefix === own) used.add(src.slice(own.length));
+                if (!fs.existsSync(bases[prefix])) continue;
+                checked++;
+                if (!fs.existsSync(path.join(bases[prefix], src.slice(prefix.length)))) {
+                    errors.push(`${path.relative(root, file)}: ${src} does not exist`);
+                }
+            }
+        }
+    }
+    for (const name of fs.readdirSync(path.join(root, "assets"))) {
+        if (!name.startsWith(".") && !used.has(`assets/${name}`)) errors.push(`assets/${name} is not used; remove it`);
+    }
+    return { errors, checked };
+}
+
+/**
  * The ids of every document and embedded document in a set of packs.
  * @param {{doc: object}[]} entries
  * @returns {Set<string>}
@@ -489,6 +549,8 @@ export function validate(root = ROOT) {
 
     errors.push(...checkOracleTree(root, packs));
     errors.push(...checkTranslations(root));
+    const images = checkImages(root, packs);
+    errors.push(...images.errors);
 
     for (const id of Object.keys(KNOWN_RANGE_ISSUES)) {
         if (!stillKnownTables.has(id)) errors.push(`KNOWN_RANGE_ISSUES: ${id} has no range problem now; remove it`);
@@ -498,7 +560,7 @@ export function validate(root = ROOT) {
     }
 
     const external = externalIds.size ? `, including ${[...externalIds.keys()].join(", ")}` : "";
-    const summary = `${tables} tables, ${macros} macros, ${links} links checked${external}`;
+    const summary = `${tables} tables, ${macros} macros, ${links} links, ${images.checked} images checked${external}`;
     return { errors, known, summary };
 }
 
