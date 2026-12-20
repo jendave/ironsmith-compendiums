@@ -231,11 +231,11 @@
       },
       "MoveOracles": {
         "Name": "Add Ironsmith oracles to moves",
-        "Hint": "Pay the Price offers the Ironsmith version of its oracle beside its own, and Reveal a Danger offers the Ironsmith Danger Result: on the move, its chat card, its roll result and the menu of a link to it. An Ironsmith oracle split across three tables rolls one of them at random. Requires a version of the Ironsworn & Starforged system with move oracle extensions."
+        "Hint": "Add the Ironsmith versions of Pay the Price and Reveal a Danger."
       },
       "CharacterNames": {
         "Name": "Names for new Ironsworn characters",
-        "Hint": "The name the Create Actor dialog rolls for a new Ironsworn character. Requires a version of the Ironsworn & Starforged system with character name extensions.",
+        "Hint": "The name the Create Actor dialog rolls for a new Ironsworn character.",
         "Choices": {
           "rulebook": "Ironlander Names (rulebook)",
           "ironlander": "Ironlander Names (Ironsmith)",
@@ -246,6 +246,14 @@
           "iceland": "Icelander Names (Norse Pack)",
           "jungleland": "Junglelander Names (South American Pack)"
         }
+      },
+      "BrowserCompendiums": {
+        "Name": "Add Ironsmith resources to the character sheet",
+        "Hint": "List the Ironsmith in the asset browser, the foes in the foe browser and the moves in the move list. Turn off if using Custom folders."
+      },
+      "FlavorPackAssets": {
+        "Name": "Include the flavor pack assets",
+        "Hint": "List the African, Indian, Japanese, Norse and South American flavor pack assets in the asset browser. \"Add Ironsmith resources to the character sheet\" must also be enabled."
       }
     },
     "MOVE": {
@@ -254,6 +262,15 @@
     "SITE": {
       "OpenThemes": "Open Ironsmith Site Themes",
       "OpenDomains": "Open Ironsmith Site Domains"
+    },
+    "BROWSER": {
+      "Ironsmith": "Ironsmith",
+      "African": "Ironsmith African",
+      "Indian": "Ironsmith Indian",
+      "Japanese": "Ironsmith Japanese",
+      "Norse": "Ironsmith Norse",
+      "SouthAmerican": "Ironsmith South American",
+      "IronswornCustom": "Ironsworn Custom"
     }
   }
 }

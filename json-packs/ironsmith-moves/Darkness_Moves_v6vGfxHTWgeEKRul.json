@@ -5,7 +5,7 @@
   "type": "Item",
   "_id": "v6vGfxHTWgeEKRul",
   "sort": 200000,
-  "color": null,
+  "color": "#805a90",
   "flags": {},
   "_stats": {
     "systemId": "foundry-ironsworn",

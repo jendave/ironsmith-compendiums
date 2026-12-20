@@ -2,7 +2,7 @@
 
 [Ironsmith Compendiums for Ironsworn](https://foundryvtt.com/packages/ironsmith-expanded-oracles)
 
-## [3.0.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-12-17)
+## [3.0.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-12-19)
 
 * Rewrote the module's code. The oracle trees are now data (`esmodules/oracle-data.js`) merged into the system's Ironsworn and Delve trees by Datasworn id, instead of a long script that looked folders up by their displayed names.
   * Each Ironsmith oracle that expands a rulebook oracle, such as `Action (Ironsmith)`, is listed right after it instead of at the end of its folder. The tree holds the same oracles and tables as before.
@@ -11,6 +11,7 @@
 * Add the `Add Ironsmith oracles to moves` game setting, off by default: Pay the Price offers `Pay the Price (Ironsmith)` and the Delve Reveal a Danger offers the Ironsmith `Danger Result`. Requires a version of the Ironsworn & Starforged system with move oracle extensions.
 * Add the `Names for new Ironsworn characters` game setting: the Create Actor dialog can roll a new Ironsworn character's name on the Ironsmith Ironlander or Elf Names, or a flavor pack's names, instead of the rulebook's. Requires a version of the Ironsworn & Starforged system with character name extensions.
 * The Delve site sheet's empty theme and domain slots offer the Ironsmith Site Themes and Site Domains compendiums beside the system's own. Requires a version of the Ironsworn & Starforged system with site compendium extensions.
+* Add the `Add Ironsmith assets, foes and moves to the character sheet` game setting, off by default: the Ironsmith and flavor pack assets, foes and moves are listed in the character sheet's asset browser, foe browser and move list, one category per compendium folder, without copying them into the Custom Assets and Custom Moves folders (which still work). The flavor pack assets are only listed with the `Include the flavor pack assets` setting on as well, also off by default. Requires a version of the Ironsworn & Starforged system with compendium browser extensions.
 * Gave each Ironsmith Site Theme and Site Domain its own icon, from [game-icons.net](https://game-icons.net/).
 * Updated the Action Roll and Progress Roll macros so they no longer log deprecation warnings in Foundry v13 and v14. Closing their dialog without confirming now rolls nothing. Fixed the Action Roll's chat heading.
 * The Ask the Oracle macros no longer leave a global variable behind.
@@ -19,6 +20,7 @@
 * Removed the exporting user's id from the ownership and last-modified fields of every compendium entry.
 * Added validation of the compendium sources, images, macros and oracle trees to the build, unit tests (Vitest) and CI.
 * Moved the one-off migration script to `script/migrations/`.
+* Gave the Corruption and Darkness move folders colors, so their move list categories have colored borders like the rulebook's.
 
 ## [2.4.0](https://github.com/jendave/ironsmith-compendiums/blob/main/CHANGELOG.md) (2026-08-09)
 

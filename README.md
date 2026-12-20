@@ -89,6 +89,16 @@ Each Ironsmith theme and domain has its own icon, from [game-icons.net](https://
 
 Copy the desired foes from the `Ironsmith Foes` or `Pack Foes` compendiums into the `Actors` tab in FoundryVTT.
 
+### Assets, Foes and Moves in the Character Sheet
+
+Turn on the `Add Ironsmith assets, foes and moves to the character sheet` game setting (off by default) to list them without copying anything:
+
+* The Ironsmith assets appear in the character sheet's asset browser, in the Ironsworn section. The flavor pack assets join them only if the `Include the flavor pack assets` setting (off by default) is on too.
+* The Ironsmith and flavor pack foes appear in the foe browser.
+* The Ironsmith Corruption and Darkness moves appear in the character sheet's move list.
+
+Each compendium folder becomes a category, such as `Ironsmith: Ritual`, `Ironsmith: Corruption` or `Ironsmith Japanese: Firstborn`. This needs a version of the Ironsworn & Starforged system with compendium browser extensions. The Custom Assets and Custom Moves folders below still work, whether the setting is on or off; leave the setting off if you already copy the Ironsmith items there, or they will be listed twice.
+
 ### Assets and Moves
 
 * Use the following method to integrate the `Ironsmith Assets` into the character sheet.

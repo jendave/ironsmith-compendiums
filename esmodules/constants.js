@@ -16,6 +16,12 @@ export const MOVE_ORACLES_SETTING = "moveOracles";
 /** The world setting choosing the name table a new Ironsworn character's random name is rolled on. */
 export const CHARACTER_NAMES_SETTING = "characterNames";
 
+/** The world setting that adds the Ironsmith assets, foes and moves to the character sheet's browsers. */
+export const BROWSER_COMPENDIUMS_SETTING = "browserCompendiums";
+
+/** The world setting that adds the flavor packs' assets to the asset browser too. */
+export const FLAVOR_PACK_ASSETS_SETTING = "flavorPackAssets";
+
 /** The compendium holding the Ironsmith Expanded Oracles, which hold every oracle outside the flavor packs. */
 export const EXPANDED_PACK = "ironsmithexpandedoracles";
 
